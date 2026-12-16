@@ -582,7 +582,7 @@
 
       <div class="start-bar">
         <button class="btn-primary" id="startBtn" type="button">เริ่มสอบ</button>
-        <p class="version-tag" id="versionTag">เวอร์ชัน 4.8.0</p>
+        <p class="version-tag" id="versionTag">เวอร์ชัน 4.8.2</p>
       </div>
     </div>
   </section>
@@ -757,7 +757,7 @@
   const TIMEOUT = { start: 8000, chat: 12000, tts: 20000, evaluate: 30000 };
   const CHAT_HISTORY_LINES = 30;
   const DEBUG = new URLSearchParams(location.search).has("debug");
-  const APP_VERSION = "4.8.0";
+  const APP_VERSION = "4.8.2";
   const QS = new URLSearchParams(location.search);
   // Face lab (S0): camera + MediaPipe Face Landmarker, staging page only, opened with ?face=1.
   // Nothing of it loads on the production page or without the parameter.
@@ -912,22 +912,45 @@
     };
   }
 
-  function isAway(f, cfg) {
+  // Head pose is judged against the person's own usual pose (median of recent frames), because
+  // the camera sits above or below the screen: looking at the screen already reads as "down"
+  // (S0 on a laptop: 54–100% of frames were "away" with absolute angles). Eyes looking down at
+  // the screen are normal too, so gazeDown is recorded but does not count as away.
+  function awayCauses(f, base, cfg) {
     cfg = cfg || FACE_CFG;
-    return (f.yaw != null && Math.abs(f.yaw) > cfg.awayYawDeg) ||
-      (f.pitch != null && Math.abs(f.pitch) > cfg.awayPitchDeg) ||
-      f.gazeSide > cfg.gazeMin || f.gazeDown > cfg.gazeMin;
+    const ready = base && base.n >= 10;
+    return {
+      yaw: ready && f.yaw != null && Math.abs(f.yaw - base.yaw) > cfg.awayYawDeg,
+      pitch: ready && f.pitch != null && Math.abs(f.pitch - base.pitch) > cfg.awayPitchDeg,
+      gazeSide: f.gazeSide > cfg.gazeMin,
+      gazeDown: f.gazeDown > cfg.gazeMin,
+    };
+  }
+  function isAway(f, base, cfg) {
+    const c = awayCauses(f, base, cfg);
+    return c.yaw || c.pitch || c.gazeSide;
+  }
+
+  function median(arr) {
+    if (!arr.length) return null;
+    const s = arr.slice().sort((x, y) => x - y);
+    return s[Math.floor((s.length - 1) / 2)];
   }
 
   function newFaceStats() {
     return { buckets: {}, events: [], runs: {}, recentSmile: [], frames: 0, valid: 0,
-      yaw: [999, -999], pitch: [999, -999], layout: null };
+      yaw: [999, -999], pitch: [999, -999], layout: null,
+      hist: { yaw: [], pitch: [] }, causes: { yaw: 0, pitch: 0, gazeSide: 0, gazeDown: 0 } };
+  }
+
+  function faceBaseline(st) {
+    return { n: st.hist.yaw.length, yaw: median(st.hist.yaw), pitch: median(st.hist.pitch) };
   }
 
   // phase: "greet_speak" | "greet_listen" | "greet_idle" | "speak" | "listen" | "idle"
   function addFaceFrame(st, f, phase, tMs, clock, cfg) {
     cfg = cfg || FACE_CFG;
-    const b = st.buckets[phase] || (st.buckets[phase] = { frames: 0, valid: 0, smile: 0, smileSum: 0, cheekSum: 0, away: 0 });
+    const b = st.buckets[phase] || (st.buckets[phase] = { frames: 0, valid: 0, smile: 0, smileSum: 0, cheekSum: 0, away: 0, smiles: [] });
     st.frames++; b.frames++;
     const valid = f.faces > 0;
     let away = false;
@@ -939,8 +962,15 @@
       const smooth = sorted[Math.floor((sorted.length - 1) / 2)];   // lower median while < 3 frames
       if (smooth >= cfg.smileMin) b.smile++;
       b.smileSum += f.smile; b.cheekSum += f.cheek;
-      away = isAway(f, cfg);
+      if (b.smiles.length < 2000) b.smiles.push(f.smile);
+      const causes = awayCauses(f, faceBaseline(st), cfg);
+      for (const k of Object.keys(causes)) if (causes[k]) st.causes[k]++;
+      away = causes.yaw || causes.pitch || causes.gazeSide;
       if (away) b.away++;
+      if (f.yaw != null && f.pitch != null) {
+        st.hist.yaw.push(f.yaw); st.hist.pitch.push(f.pitch);
+        if (st.hist.yaw.length > 120) { st.hist.yaw.shift(); st.hist.pitch.shift(); }   // last ~60 s
+      }
       if (f.yaw != null) { st.yaw[0] = Math.min(st.yaw[0], f.yaw); st.yaw[1] = Math.max(st.yaw[1], f.yaw); }
       if (f.pitch != null) { st.pitch[0] = Math.min(st.pitch[0], f.pitch); st.pitch[1] = Math.max(st.pitch[1], f.pitch); }
       if (f.layout) st.layout = f.layout;
@@ -969,12 +999,16 @@
     for (const type of Object.keys(st.runs)) closeRun(st, type, cfg);
     const pct = (n, d) => (d ? Math.round((100 * n) / d) : null);
     const buckets = {};
+    const r2 = (x) => (x == null ? null : Math.round(100 * x) / 100);
+    const q = (arr, p) => { if (!arr.length) return null; const s = arr.slice().sort((x, y) => x - y); return s[Math.min(s.length - 1, Math.floor(p * s.length))]; };
     for (const [k, b] of Object.entries(st.buckets)) {
       buckets[k] = {
         frames: b.frames, valid: b.valid,
         valid_pct: pct(b.valid, b.frames),
         smile_pct: pct(b.smile, b.valid),
         smile_avg: b.valid ? Math.round((100 * b.smileSum) / b.valid) / 100 : null,
+        smile_p90: r2(q(b.smiles, 0.9)),
+        smile_max: r2(b.smiles.length ? Math.max(...b.smiles) : null),
         cheek_avg: b.valid ? Math.round((100 * b.cheekSum) / b.valid) / 100 : null,
         away_pct: pct(b.away, b.valid),
       };
@@ -984,6 +1018,8 @@
       frames: st.frames, valid_pct: pct(st.valid, st.frames), buckets,
       events: st.events.slice(0, 50),
       yaw_range: [r1(st.yaw[0]), r1(st.yaw[1])], pitch_range: [r1(st.pitch[0]), r1(st.pitch[1])],
+      baseline: (() => { const bl = faceBaseline(st); return { yaw: bl.yaw == null ? null : Math.round(bl.yaw), pitch: bl.pitch == null ? null : Math.round(bl.pitch) }; })(),
+      away_causes_pct: Object.fromEntries(Object.entries(st.causes).map(([k, n]) => [k, pct(n, st.valid)])),
       matrix_layout: st.layout,
     };
   }
@@ -998,7 +1034,16 @@
     ];
     const fps = Math.min(4, Math.max(1, Number(QS.get("fps")) || 2));
     let lm = null, stream = null, video = null, timer = null, run = 0;
-    let st = newFaceStats(), info = {}, detectMs = [], hiddenAt = 0, startedAt = 0, panel = null;
+    let st = newFaceStats(), info = {}, detectMs = [], hiddenAt = 0, hiddenMs = 0, startedAt = 0, panel = null, panelFolded = false;
+    // Microphone loudness per spoken turn (recorder path), measured with or without the camera,
+    // to tell "camera lowers the mic" from "phone held at face level is farther from the mic".
+    let micTimer = null, micPeak = 0, micWasListening = false, micTurns = [];
+    function micTick() {
+      const on = state === "listening";
+      if (on) micPeak = Math.max(micPeak, recLevel || 0);
+      if (micWasListening && !on) { if (micTurns.length < 100) micTurns.push(Math.round(micPeak * 1000) / 1000); micPeak = 0; }
+      micWasListening = on;
+    }
 
     function clock() {
       try { return new Date().toLocaleTimeString("th-TH", { hour12: false, timeZone: "Asia/Bangkok" }); } catch { return ""; }
@@ -1035,8 +1080,10 @@
     async function begin() {
       stop();
       const my = ++run;
-      st = newFaceStats(); detectMs = []; info = { camera: FACE_LAB ? "starting" : "off", fps_target: FACE_LAB ? fps : 0 };
+      st = newFaceStats(); detectMs = []; hiddenAt = 0; hiddenMs = 0; info ={ camera: FACE_LAB ? "starting" : "off", fps_target: FACE_LAB ? fps : 0 };
       startedAt = performance.now();
+      micPeak = 0; micWasListening = false; micTurns = [];
+      if (USE_RECORDER) micTimer = setInterval(micTick, 100);
       if (!FACE_LAB) return;
       showPanel();
       try {
@@ -1048,7 +1095,7 @@
         video.setAttribute("playsinline", ""); video.muted = true; video.autoplay = true;
         video.srcObject = stream;
         video.style.cssText = DEBUG
-          ? "position:fixed;left:8px;bottom:8px;width:96px;height:72px;object-fit:cover;transform:scaleX(-1);border-radius:8px;z-index:60;"
+          ? "position:fixed;left:8px;top:calc(env(safe-area-inset-top) + 66px);width:64px;height:48px;object-fit:cover;transform:scaleX(-1);border-radius:8px;z-index:60;opacity:.9;"
           : "position:fixed;left:0;bottom:0;width:2px;height:2px;opacity:0;pointer-events:none;";
         document.body.appendChild(video);
         try { await video.play(); } catch {}
@@ -1080,6 +1127,7 @@
     function stop() {
       run++;
       clearInterval(timer); timer = null;
+      clearInterval(micTimer); micTimer = null;
       try { stream && stream.getTracks().forEach((t) => t.stop()); } catch {}
       stream = null;
       if (video) { try { video.remove(); } catch {} video = null; }
@@ -1090,7 +1138,9 @@
       if (!FACE_LAB || el.session.hidden) return;
       if (hidden) hiddenAt = performance.now();
       else if (hiddenAt) {
-        st.events.push({ t: clock(), type: "tab_hidden", sec: Math.round((performance.now() - hiddenAt) / 1000) });
+        const ms = performance.now() - hiddenAt;
+        hiddenMs += ms;   // frames are not sampled while hidden, so fps excludes this time
+        st.events.push({ t: clock(), type: "tab_hidden", sec: Math.round(ms / 1000) });
         hiddenAt = 0;
       }
     }
@@ -1098,7 +1148,9 @@
     function showPanel() {
       if (!DEBUG || panel) return;
       panel = document.createElement("pre");
-      panel.style.cssText = "position:fixed;left:112px;bottom:8px;margin:0;padding:6px 8px;font:11px/1.35 ui-monospace,Menlo,monospace;background:rgba(0,0,0,.72);color:#fff;border-radius:8px;z-index:60;pointer-events:none;white-space:pre;";
+      // Top of the screen, under the header: never over the talk button. Tap the panel to fold it.
+      panel.style.cssText = "position:fixed;left:78px;top:calc(env(safe-area-inset-top) + 66px);margin:0;padding:4px 6px;font:10px/1.3 ui-monospace,Menlo,monospace;background:rgba(0,0,0,.6);color:#fff;border-radius:8px;z-index:60;white-space:pre;max-width:calc(100vw - 90px);overflow:hidden;";
+      panel.addEventListener("click", () => { panelFolded = !panelFolded; renderPanel(null); });
       document.body.appendChild(panel);
     }
 
@@ -1107,12 +1159,15 @@
       const avgMs = detectMs.length ? detectMs.reduce((a, b) => a + b, 0) / detectMs.length : 0;
       const n2 = (x) => (x == null ? "-" : x.toFixed(2));
       const n0 = (x) => (x == null ? "-" : Math.round(x));
+      if (panelFolded) { panel.textContent = "▸ " + (f && f.faces ? "หน้า ✓" : "หน้า ✗"); return; }
       panel.textContent = [
+        USE_RECORDER ? "mic " + (recLevel || 0).toFixed(3) + (state === "listening" ? " (เกณฑ์ " + VOICE_RMS + ")" : "") : "",
         "cam " + info.camera + " | " + (info.delegate || "…") + " | " + (info.model || "…"),
         "fps " + fps + " | detect " + avgMs.toFixed(0) + " ms | " + phaseNow(),
         f ? "faces " + f.faces + (f.faces > 1 ? " (2nd " + n2(f.secondRatio) + ")" : "") : "faces -",
         f && f.faces ? "smile " + n2(f.smile) + "  cheek " + n2(f.cheek) : "",
         f && f.faces ? "yaw " + n0(f.yaw) + "°  pitch " + n0(f.pitch) + "° [" + f.layout + "]" : "",
+        f && f.faces ? (() => { const bl = faceBaseline(st); return bl.n >= 10 ? "ปกติ yaw " + n0(bl.yaw) + "° pitch " + n0(bl.pitch) + "° → " + (isAway(f, bl) ? "หันออก" : "มองจอ") : "กำลังเรียนท่าปกติ…"; })() : "",
         f && f.faces ? "gaze side " + n2(f.gazeSide) + "  down " + n2(f.gazeDown) : "",
       ].filter(Boolean).join("\n");
     }
@@ -1125,7 +1180,7 @@
 
     function report(turnMetrics) {
       const reply = (turnMetrics || []).map((m) => m.reply_audio_ms).filter((x) => typeof x === "number");
-      const secs = (performance.now() - startedAt) / 1000;
+      const secs = (performance.now() - startedAt - hiddenMs - (hiddenAt ? performance.now() - hiddenAt : 0)) / 1000;
       const data = {
         v: 1, app: APP_VERSION, at: clock(),
         device: { platform: isIOS ? "ios" : isAndroid ? "android" : "desktop", mic: USE_RECORDER ? "rec" : "sr", ua: navigator.userAgent.slice(0, 160) },
@@ -1134,6 +1189,7 @@
         fps_real: secs > 0 ? Math.round((10 * st.frames) / secs) / 10 : null,
         face: finishFaceStats(st),
         voice: { turns: reply.length, reply_audio_ms_p50: quantile(reply, 0.5), reply_audio_ms_p90: quantile(reply, 0.9) },
+        mic: USE_RECORDER ? { threshold: VOICE_RMS, turn_peaks: micTurns, quiet_turns: micTurns.filter((x) => x < VOICE_RMS).length } : null,
       };
       const text = JSON.stringify(data);
       let box = $("faceLabReport");
@@ -1157,6 +1213,7 @@
           "ยิ้มช่วงทักทาย(ฟัง): " + sp("greet_listen") + " | ยิ้มตอนฟัง: " + sp("listen") + " | ยิ้มตอนพูด: " + sp("speak") + "\n" +
           "เห็นหน้า " + (data.face.valid_pct ?? "-") + "% | เหตุการณ์ " + data.face.events.length + " | ได้ยินเสียงตอบ (กลาง) " + (data.voice.reply_audio_ms_p50 ?? "-") + " ms"
         : "ไม่ได้เปิดกล้อง (รอบเทียบ) | ได้ยินเสียงตอบ (กลาง) " + (data.voice.reply_audio_ms_p50 ?? "-") + " ms จาก " + data.voice.turns + " รอบ";
+      if (data.mic) p.textContent += "\nไมค์: ดังสุดต่อรอบ " + (data.mic.turn_peaks.join(", ") || "-") + " (เกณฑ์ " + data.mic.threshold + ") | เบาเกินเกณฑ์ " + data.mic.quiet_turns + " รอบ";
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "btn-secondary";
