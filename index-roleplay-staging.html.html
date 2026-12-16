@@ -1,0 +1,2945 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light only">
+  <meta name="theme-color" content="#FFF8F1">
+  <meta http-equiv="Cache-Control" content="no-cache">
+  <title>ระบบทดสอบมาตรฐานบริการลูกค้า</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%226.2%20-1.6%2058.6%2058.6%22%3E%3Cpath%20d%3D%22M32.7278%2019.083L30.0786%2021.734L36.43%2027.9966C36.5443%2028.0703%2036.6595%2028.1506%2036.7549%2028.2526L41.36%2032.8558L42.3517%2033.8352L42.3441%2033.8399L43.8789%2035.3756C44.5957%2036.0924%2044.5957%2037.2645%2043.8789%2037.9804L36.7549%2045.0996C36.04%2045.8202%2034.8679%2045.8202%2034.1464%2045.0996L27.03%2037.9804C26.3112%2037.2654%2026.3112%2036.0924%2027.03%2035.3756L28.4589%2033.9448L23.1653%2028.6474L17.8547%2033.9542C16.3596%2035.4521%2016.3596%2037.901%2017.8547%2039.4074L32.7287%2054.2739C34.2285%2055.7737%2036.6794%2055.7737%2038.1791%2054.2739L53.0522%2039.4074C54.5511%2037.902%2054.5511%2035.453%2053.0522%2033.9542L38.1791%2019.0839C36.6794%2017.5785%2034.2285%2017.5785%2032.7287%2019.0839L32.7278%2019.083Z%22%20fill%3D%22url%28%23paint0_radial_1960_7402%29%22/%3E%0A%3Cmask%20id%3D%22mask0_1960_7402%22%20style%3D%22mask-type%3Aluminance%22%20maskUnits%3D%22userSpaceOnUse%22%20x%3D%2216%22%20y%3D%2217%22%20width%3D%2239%22%20height%3D%2239%22%3E%0A%3Cpath%20d%3D%22M32.7278%2019.083L30.0786%2021.734L36.43%2027.9966C36.5443%2028.0703%2036.6595%2028.1506%2036.7549%2028.2526L41.36%2032.8558L42.3517%2033.8352L42.3441%2033.8399L43.8789%2035.3756C44.5957%2036.0924%2044.5957%2037.2645%2043.8789%2037.9804L36.7549%2045.0996C36.04%2045.8202%2034.8679%2045.8202%2034.1464%2045.0996L27.03%2037.9804C26.3112%2037.2654%2026.3112%2036.0924%2027.03%2035.3756L28.4589%2033.9448L23.1653%2028.6474L17.8547%2033.9542C16.3596%2035.4521%2016.3596%2037.901%2017.8547%2039.4074L32.7287%2054.2739C34.2285%2055.7737%2036.6794%2055.7737%2038.1791%2054.2739L53.0522%2039.4074C54.5511%2037.902%2054.5511%2035.453%2053.0522%2033.9542L38.1791%2019.0839C36.6794%2017.5785%2034.2285%2017.5785%2032.7287%2019.0839L32.7278%2019.083Z%22%20fill%3D%22white%22/%3E%0A%3C/mask%3E%0A%3Cg%20mask%3D%22url%28%23mask0_1960_7402%29%22%3E%0A%3Cpath%20opacity%3D%220.62%22%20d%3D%22M35.4526%2036.6761H55.7346L35.4526%2016.3979V36.6761Z%22%20fill%3D%22%23F8DF8D%22/%3E%0A%3Cpath%20opacity%3D%220.29%22%20d%3D%22M35.4526%2036.676V56.958L55.7346%2036.676H35.4526Z%22%20fill%3D%22%23F8DF8D%22/%3E%0A%3Cpath%20opacity%3D%220.12%22%20d%3D%22M35.4527%2036.6761V16.3979L15.167%2036.6761H35.4527Z%22%20fill%3D%22%23F8DF8D%22/%3E%0A%3C/g%3E%0A%3Cpath%20d%3D%22M32.7278%201.41907L17.8537%2016.2941C16.3587%2017.7882%2016.3587%2020.2437%2017.8537%2021.7407L32.7278%2036.6128C34.2275%2038.1136%2036.6784%2038.1136%2038.1782%2036.6128L40.8396%2033.9467L34.5411%2027.736C34.3976%2027.6576%2034.2748%2027.5594%2034.1463%2027.4404L27.0299%2020.3183C26.3112%2019.6034%2026.3112%2018.4313%2027.0299%2017.7173L34.1463%2010.5934C34.8679%209.87279%2036.0399%209.87279%2036.7549%2010.5934L43.8788%2017.7173C44.5957%2018.4313%2044.5957%2019.6034%2043.8788%2020.3183L42.4527%2021.7454L47.7444%2027.0475L53.0513%2021.7407C54.5501%2020.2437%2054.5501%2017.7882%2053.0513%2016.2941L38.1782%201.41907C36.6784%20-0.0788179%2034.2275%20-0.0788179%2032.7278%201.41907Z%22%20fill%3D%22url%28%23paint1_radial_1960_7402%29%22/%3E%0A%3Cmask%20id%3D%22mask1_1960_7402%22%20style%3D%22mask-type%3Aluminance%22%20maskUnits%3D%22userSpaceOnUse%22%20x%3D%2216%22%20y%3D%220%22%20width%3D%2239%22%20height%3D%2238%22%3E%0A%3Cpath%20d%3D%22M32.7278%201.41907L17.8537%2016.2941C16.3587%2017.7882%2016.3587%2020.2437%2017.8537%2021.7407L32.7278%2036.6128C34.2275%2038.1136%2036.6784%2038.1136%2038.1782%2036.6128L40.8396%2033.9467L34.5411%2027.736C34.3976%2027.6576%2034.2748%2027.5594%2034.1463%2027.4404L27.0299%2020.3183C26.3112%2019.6034%2026.3112%2018.4313%2027.0299%2017.7173L34.1463%2010.5934C34.8679%209.87279%2036.0399%209.87279%2036.7549%2010.5934L43.8788%2017.7173C44.5957%2018.4313%2044.5957%2019.6034%2043.8788%2020.3183L42.4527%2021.7454L47.7444%2027.0475L53.0513%2021.7407C54.5501%2020.2437%2054.5501%2017.7882%2053.0513%2016.2941L38.1782%201.41907C36.6784%20-0.0788179%2034.2275%20-0.0788179%2032.7278%201.41907Z%22%20fill%3D%22white%22/%3E%0A%3C/mask%3E%0A%3Cg%20mask%3D%22url%28%23mask1_1960_7402%29%22%3E%0A%3Cpath%20opacity%3D%220.62%22%20d%3D%22M35.4526%2019.0047H55.7346L35.4526%20-1.27441V19.0047Z%22%20fill%3D%22%23F8DF8D%22/%3E%0A%3Cpath%20opacity%3D%220.29%22%20d%3D%22M35.4526%2019.0046V39.2875L55.7346%2019.0046H35.4526Z%22%20fill%3D%22%23F8DF8D%22/%3E%0A%3Cpath%20opacity%3D%220.12%22%20d%3D%22M35.4527%2019.0047V-1.27441L15.167%2019.0047H35.4527Z%22%20fill%3D%22%23F8DF8D%22/%3E%0A%3C/g%3E%0A%3Cpath%20d%3D%22M8.87964%2074.569H4.38597L3.5983%2076.457C3.39997%2076.9188%203.29986%2077.2663%203.29986%2077.5015C3.29986%2077.6857%203.3858%2077.8453%203.5558%2077.9851C3.7258%2078.123%204.0913%2078.2117%204.65136%2078.2486V78.5772H0.989746V78.2486C1.47236%2078.1607%201.78497%2078.0474%201.92663%2077.9086C2.21563%2077.6233%202.53863%2077.0482%202.89469%2076.184L6.98414%2066.3108H7.29108L11.3361%2076.2945C11.6563%2077.0926%2011.9491%2077.6101%2012.2154%2077.8481C12.4808%2078.0852%2012.852%2078.2202%2013.328%2078.2495V78.5782H8.73797V78.2495C9.2083%2078.2268%209.52186%2078.1485%209.68052%2078.0125C9.84013%2077.8774%209.91947%2077.7112%209.91947%2077.5128C9.91947%2077.2569%209.80708%2076.8508%209.58041%2076.2945L8.87775%2074.57L8.87964%2074.569ZM8.64447%2073.9117L6.6753%2069.0657L4.6523%2073.9117H8.64447Z%22%20fill%3D%22%23F2DC80%22/%3E%0A%3Cpath%20d%3D%22M20.4209%2066.5385V66.1995H24.5415V66.5385H24.1051C23.6433%2066.5385%2023.291%2066.7435%2023.0502%2067.1505C22.9302%2067.3394%2022.8698%2067.7767%2022.8698%2068.4642V73.4821C22.8698%2074.7212%2022.7536%2075.6826%2022.5241%2076.3655C22.2927%2077.0492%2021.8375%2077.6357%2021.1604%2078.1268C20.4832%2078.617%2019.5614%2078.8635%2018.3979%2078.8635C17.1276%2078.8635%2016.1652%2078.6302%2015.5088%2078.1618C14.8524%2077.6933%2014.3849%2077.0625%2014.1082%2076.2701C13.924%2075.7261%2013.8315%2074.7108%2013.8315%2073.2224V68.3972C13.8315%2067.635%2013.7342%2067.1335%2013.5387%2066.8955C13.3441%2066.6575%2013.0268%2066.5385%2012.5857%2066.5385H12.1494V66.1995H17.1748V66.5385H16.7281C16.2455%2066.5385%2015.9007%2066.701%2015.6949%2067.0249C15.5532%2067.2459%2015.4814%2067.7011%2015.4814%2068.3972V73.7777C15.4814%2074.2612%2015.5239%2074.8128%2015.6051%2075.4314C15.6854%2076.0519%2015.8365%2076.5355%2016.0566%2076.8821C16.2757%2077.2296%2016.5902%2077.5158%2016.9991%2077.7434C17.4071%2077.9691%2017.9058%2078.0825%2018.4942%2078.0825C19.2535%2078.0825%2019.9335%2077.9059%2020.5332%2077.5498C21.132%2077.1947%2021.5419%2076.7423%2021.762%2076.1907C21.982%2075.6392%2022.0925%2074.7108%2022.0925%2073.4056V68.3981C22.0925%2067.6199%2022.0132%2067.1373%2021.8583%2066.9484C21.6382%2066.6755%2021.3077%2066.5395%2020.8676%2066.5395H20.4209V66.5385Z%22%20fill%3D%22%23F2DC80%22/%3E%0A%3Cpath%20d%3D%22M36.5917%2078.5783H33.4949L29.5556%2072.7379C29.2647%2072.7445%2029.0267%2072.7483%2028.8426%2072.7483C28.7708%2072.7483%2028.6943%2072.7464%2028.6083%2072.7426C28.5224%2072.7388%2028.4346%2072.7379%2028.342%2072.7379V76.3674C28.342%2077.1541%2028.4204%2077.6414%2028.5762%2077.8341C28.7953%2078.1014%2029.1221%2078.2355%2029.5556%2078.2355H30.0127V78.5783H25.0317V78.2355H25.4681C25.9573%2078.2355%2026.3077%2078.0627%2026.5221%2077.7189C26.642%2077.529%2026.7025%2077.0776%2026.7025%2076.3683V68.2933C26.7025%2067.5085%2026.6241%2067.0183%2026.4682%2066.8275C26.2406%2066.5527%2025.9072%2066.4148%2025.4681%2066.4148H25.0317V66.071H29.2676C30.5029%2066.071%2031.4134%2066.1693%2031.998%2066.3638C32.5826%2066.5593%2033.0812%2066.9144%2033.4892%2067.4348C33.8963%2067.9533%2034.0993%2068.5729%2034.0993%2069.2907C34.0993%2070.0613%2033.868%2070.73%2033.4042%2071.2948C32.9386%2071.8605%2032.2161%2072.2609%2031.2367%2072.498L33.6309%2076.0822C34.1853%2076.9067%2034.6585%2077.4544%2035.0532%2077.7245C35.4471%2077.9965%2035.9599%2078.1665%2036.5908%2078.2355V78.5783H36.5917ZM28.342%2072.1523C28.4487%2072.1523%2028.5432%2072.1552%2028.6254%2072.158C28.7056%2072.1627%2028.7717%2072.1637%2028.8208%2072.1637C29.9287%2072.1637%2030.7626%2071.9049%2031.3274%2071.3854C31.8922%2070.865%2032.1736%2070.2087%2032.1736%2069.4163C32.1736%2068.6239%2031.947%2068.0015%2031.4927%2067.5142C31.0384%2067.0249%2030.4349%2066.7813%2029.6822%2066.7813C29.3554%2066.7813%2028.9087%2066.8389%2028.342%2066.9532V72.1523Z%22%20fill%3D%22%23F2DC80%22/%3E%0A%3Cpath%20d%3D%22M41.6811%2065.7971C43.1856%2065.7971%2044.4908%2066.4252%2045.5977%2067.6803C46.7065%2068.9346%2047.2599%2070.5023%2047.2599%2072.3818C47.2599%2074.2612%2046.7027%2075.9216%2045.5873%2077.1966C44.4738%2078.4706%2043.1251%2079.1081%2041.5413%2079.1081C39.9575%2079.1081%2038.6022%2078.4867%2037.5123%2077.2438C36.4224%2075.999%2035.8784%2074.3868%2035.8784%2072.4063C35.8784%2070.4258%2036.5074%2068.7391%2037.7626%2067.4641C38.8553%2066.3525%2040.1605%2065.7981%2041.6801%2065.7981L41.6811%2065.7971ZM41.5205%2066.4837C40.4769%2066.4837%2039.642%2066.9078%2039.0187%2067.755C38.2301%2068.8033%2037.8372%2070.3418%2037.8372%2072.3704C37.8372%2074.3991%2038.2452%2076.0415%2039.0621%2077.1597C39.6779%2078.0163%2040.4986%2078.4432%2041.5205%2078.4432C42.6142%2078.4432%2043.5161%2077.9757%2044.2292%2077.0445C44.9422%2076.1105%2045.3002%2074.6437%2045.3002%2072.6377C45.3002%2070.4551%2044.9064%2068.8316%2044.1178%2067.7663C43.4925%2066.9106%2042.6274%2066.4837%2041.5196%2066.4837H41.5205Z%22%20fill%3D%22%23F2DC80%22/%3E%0A%3Cpath%20d%3D%22M57.7055%2078.5783H55.8166L51.8764%2072.7983C51.5855%2072.8049%2051.3485%2072.8087%2051.1624%2072.8087C51.0925%2072.8087%2051.0141%2072.8068%2050.9282%2072.803C50.8432%2072.7983%2050.7544%2072.7983%2050.6628%2072.7983V76.3909C50.6628%2077.1692%2050.7412%2077.6527%2050.897%2077.8416C51.1161%2078.106%2051.4438%2078.2392%2051.8755%2078.2392H52.3335V78.5783H47.3516V78.2392H47.7879C48.2771%2078.2392%2048.6294%2078.0683%2048.8419%2077.7283C48.9628%2077.5403%2049.0223%2077.0927%2049.0223%2076.3909V68.3981C49.0223%2067.6208%2048.9439%2067.1363%2048.7881%2066.9465C48.5605%2066.6735%2048.228%2066.5375%2047.7879%2066.5375H47.3516V66.1985H51.5874C52.8237%2066.1985%2053.7322%2066.2948%2054.3187%2066.4884C54.9043%2066.6811%2055.402%2067.0334%2055.81%2067.5472C56.2171%2068.0609%2056.422%2068.6729%2056.422%2069.3832C56.422%2070.1472%2056.1887%2070.8083%2055.7241%2071.3674C55.2594%2071.9265%2054.536%2072.3223%2053.5566%2072.5574L55.9517%2076.1057C56.5061%2076.9227%2057.0746%2077.7528%2057.4694%2078.021C57.5761%2078.0938%2057.5752%2078.106%2057.7405%2078.2024L57.7461%2078.5783M50.6628%2072.2193C50.7695%2072.2193%2050.863%2072.2193%2050.9442%2072.225C51.0264%2072.2278%2051.0916%2072.2297%2051.1416%2072.2297C52.2495%2072.2297%2053.0853%2071.9738%2053.6491%2071.4609C54.2139%2070.9453%2054.4953%2070.2955%2054.4953%2069.5097C54.4953%2068.7239%2054.2677%2068.1119%2053.8144%2067.6274C53.3601%2067.1439%2052.7566%2066.903%2052.0058%2066.903C51.6771%2066.903%2051.2304%2066.9607%2050.6628%2067.073V72.2193Z%22%20fill%3D%22%23F2DC80%22/%3E%0A%3Cpath%20d%3D%22M58.035%2078.2042C58.2692%2078.1862%2058.3429%2078.1758%2058.5034%2078.0002C58.7792%2077.6989%2059.1287%2077.0482%2059.4838%2076.184L63.5723%2066.3108H63.8802L67.9262%2076.2945C68.2463%2077.0926%2068.5382%2077.6101%2068.8045%2077.8481C69.0708%2078.0852%2069.442%2078.2202%2069.917%2078.2495V78.5782H65.3289V78.2495C65.7974%2078.2268%2066.1109%2078.1485%2066.2706%2078.0125C66.4302%2077.8774%2066.5095%2077.7112%2066.5095%2077.5128C66.5095%2077.2569%2066.3962%2076.8508%2066.1695%2076.2945L65.4659%2074.57H60.9732L60.1846%2076.4579C59.9862%2076.9197%2059.888%2077.2673%2059.888%2077.5025C59.888%2077.6866%2059.9721%2077.8462%2060.143%2077.986C60.313%2078.1239%2060.6794%2078.2127%2061.2404%2078.2495V78.5782H58.0303L58.0359%2078.2042H58.035ZM65.2317%2073.9117L63.2625%2069.0657L61.2395%2073.9117H65.2317Z%22%20fill%3D%22%23F2DC80%22/%3E%0A%3Cdefs%3E%0A%3CradialGradient%20id%3D%22paint0_radial_1960_7402%22%20cx%3D%220%22%20cy%3D%220%22%20r%3D%221%22%20gradientUnits%3D%22userSpaceOnUse%22%20gradientTransform%3D%22translate%2844.6627%2020.204%29%20scale%2837.1639%2037.1639%29%22%3E%0A%3Cstop%20stop-color%3D%22%23EEEBB0%22/%3E%0A%3Cstop%20offset%3D%220.05%22%20stop-color%3D%22%23F1E395%22/%3E%0A%3Cstop%20offset%3D%220.17%22%20stop-color%3D%22%23F8D35B%22/%3E%0A%3Cstop%20offset%3D%220.26%22%20stop-color%3D%22%23FDC936%22/%3E%0A%3Cstop%20offset%3D%220.31%22%20stop-color%3D%22%23FFC629%22/%3E%0A%3Cstop%20offset%3D%220.44%22%20stop-color%3D%22%23FFA81F%22/%3E%0A%3Cstop%20offset%3D%220.7%22%20stop-color%3D%22%23FF770E%22/%3E%0A%3Cstop%20offset%3D%220.89%22%20stop-color%3D%22%23FF5803%22/%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23FF4D00%22/%3E%0A%3C/radialGradient%3E%0A%3CradialGradient%20id%3D%22paint1_radial_1960_7402%22%20cx%3D%220%22%20cy%3D%220%22%20r%3D%221%22%20gradientUnits%3D%22userSpaceOnUse%22%20gradientTransform%3D%22translate%2856.4815%2011.5114%29%20scale%2874.953%2074.953%29%22%3E%0A%3Cstop%20stop-color%3D%22%23EEEBB0%22/%3E%0A%3Cstop%20offset%3D%220.05%22%20stop-color%3D%22%23F1E395%22/%3E%0A%3Cstop%20offset%3D%220.17%22%20stop-color%3D%22%23F8D35B%22/%3E%0A%3Cstop%20offset%3D%220.26%22%20stop-color%3D%22%23FDC936%22/%3E%0A%3Cstop%20offset%3D%220.31%22%20stop-color%3D%22%23FFC629%22/%3E%0A%3Cstop%20offset%3D%220.44%22%20stop-color%3D%22%23FFA81F%22/%3E%0A%3Cstop%20offset%3D%220.7%22%20stop-color%3D%22%23FF770E%22/%3E%0A%3Cstop%20offset%3D%220.89%22%20stop-color%3D%22%23FF5803%22/%3E%0A%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23FF4D00%22/%3E%0A%3C/radialGradient%3E%0A%3C/defs%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* ===== Theme: white + light orange, Apple-style components ===== */
+    :root {
+      --bg: #FFF8F1;              /* page: very light orange */
+      --surface: #FFFFFF;         /* grouped cells, cards */
+      --tint: #FFEBD9;            /* light orange fill */
+      --tint-strong: #FFE0C2;
+      --accent: #E8710A;          /* filled buttons (bold 19px text) */
+      --accent-text: #B4500A;     /* orange text on white / tint */
+      --label: #1C1C1E;
+      --label-2: #6C6C70;
+      --fill: rgba(118, 118, 128, 0.12);
+      --sep: rgba(60, 60, 67, 0.29);
+      --hair: 1px;
+      --red: #D7261E;
+      --red-tint: #FDECEA;
+      --green: #1E7B3C;
+      --green-tint: #E7F6EC;
+      --bar: #FFF8F1;
+      --r-cell: 12px;             /* inset grouped list */
+      --r-btn: 14px;
+      --font: "Sarabun", "Thonburi", "Leelawadee UI", "Noto Sans Thai", sans-serif;
+      color-scheme: light;
+    }
+    @media (min-resolution: 2dppx) { :root { --hair: 0.5px; } }
+
+    * { box-sizing: border-box; }
+    html, body { height: 100%; margin: 0; }
+    body {
+      font-family: var(--font);
+      font-size: 17px;
+      line-height: 1.6;
+      background: var(--bg);
+      color: var(--label);
+      -webkit-text-size-adjust: 100%;
+      -webkit-font-smoothing: antialiased;
+    }
+    button, input { font: inherit; color: inherit; }
+    button { cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; border: none; }
+    :focus-visible { outline: 3px solid rgba(232, 113, 10, 0.55); outline-offset: 2px; }
+    [hidden] { display: none !important; }
+
+    .app {
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      padding: 0 env(safe-area-inset-right) 0 env(safe-area-inset-left);
+    }
+
+    /* Navigation bar: translucent with hairline, like iOS */
+    .topbar {
+      position: relative;
+      z-index: 2;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: calc(10px + env(safe-area-inset-top)) 16px 10px;
+      background: var(--bar);
+      box-shadow: 0 var(--hair) 0 var(--sep);
+    }
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand-mark { width: 38px; height: 38px; flex: none; display: block; }
+    .brand-text { font-weight: 700; font-size: 17px; line-height: 1.3; min-width: 0; }
+    .chip-btn {
+      background: var(--tint);
+      color: var(--accent-text);
+      border-radius: 999px;
+      padding: 6px 14px;
+      min-height: 36px;
+      font-size: 15px; font-weight: 600;
+      white-space: nowrap;
+    }
+    .chip-btn:active { background: var(--tint-strong); }
+
+    .screen { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+    .wrap { width: 100%; max-width: 600px; margin: 0 auto; }
+
+    /* ===== Inset grouped list (iOS Settings style) ===== */
+    .group-title { font-size: 14px; color: var(--label-2); margin: 22px 16px 7px; }
+    .group-footer { font-size: 14px; color: var(--label-2); margin: 7px 16px 0; line-height: 1.5; }
+    .group {
+      background: var(--surface);
+      border-radius: var(--r-cell);
+      overflow: hidden;
+    }
+    .cell {
+      position: relative;
+      display: flex; align-items: center; gap: 12px;
+      min-height: 50px;
+      padding: 10px 16px;
+    }
+    .group > .cell + .cell::before,
+    .group > li + li::before {
+      content: "";
+      position: absolute; top: 0; right: 0;
+      left: var(--sep-inset, 16px);
+      border-top: var(--hair) solid var(--sep);
+    }
+    .cell-label { flex: none; width: 118px; font-weight: 500; }
+    .cell input[type="text"], .cell input:not([type]) {
+      flex: 1; min-width: 0;
+      border: none; outline: none; background: transparent;
+      font-size: 17px; /* >=16px: no iOS zoom */
+      padding: 4px 0;
+    }
+    .cell input::placeholder { color: #A1A1A6; }
+
+    /* iOS switch */
+    .switch {
+      -webkit-appearance: none; appearance: none;
+      margin-left: auto; flex: none;
+      width: 51px; height: 31px; border-radius: 999px;
+      background: rgba(120, 120, 128, 0.16);
+      position: relative; cursor: pointer;
+      transition: background-color .2s ease;
+    }
+    .switch::after {
+      content: ""; position: absolute; top: 2px; left: 2px;
+      width: 27px; height: 27px; border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 3px 8px rgba(0,0,0,.15), 0 1px 1px rgba(0,0,0,.16);
+      transition: transform .2s ease;
+    }
+    .switch:checked { background: var(--accent); }
+    .switch:checked::after { transform: translateX(20px); }
+
+    /* Numbered steps (a real sequence) */
+    .steps { list-style: none; margin: 0; padding: 0; --sep-inset: 56px; }
+    .steps li { position: relative; display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 9px 16px; counter-increment: s; }
+    .steps { counter-reset: s; }
+    .steps li::after {
+      content: counter(s);
+      order: -1; flex: none;
+      width: 28px; height: 28px; border-radius: 50%;
+      display: grid; place-items: center;
+      background: var(--tint); color: var(--accent-text);
+      font-weight: 700; font-size: 15px;
+    }
+
+    /* Buttons */
+    .btn-primary {
+      width: 100%; min-height: 52px;
+      border-radius: var(--r-btn);
+      background: var(--accent); color: #fff;
+      font-size: 19px; font-weight: 700;
+    }
+    .btn-primary:active { filter: brightness(0.92); }
+    .btn-secondary {
+      width: 100%; min-height: 52px;
+      border-radius: var(--r-btn);
+      background: var(--fill); color: var(--accent-text);
+      font-size: 17px; font-weight: 600;
+    }
+    .btn-secondary:active { background: rgba(118,118,128,.2); }
+
+    .diag-box { padding: 14px 16px; }
+    .diag-help { margin: 0 0 10px; font-size: 14px; color: var(--label-2); line-height: 1.5; }
+    .diag-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .diag-actions .btn-secondary { width: auto; flex: 1; min-height: 44px; font-size: 15px; padding: 0 12px; }
+    .diag-out { margin-top: 12px; overflow-x: auto; }
+    .diag-out table { border-collapse: collapse; width: 100%; font-size: 13px; }
+    .diag-out th, .diag-out td { text-align: left; padding: 7px 6px; vertical-align: top; box-shadow: inset 0 calc(var(--hair) * -1) 0 var(--sep); }
+    .diag-out th { color: var(--label-2); font-weight: 600; white-space: nowrap; }
+    .diag-out td.m { font-family: ui-monospace, Menlo, monospace; font-size: 12px; word-break: break-all; }
+    .diag-out .ok { color: var(--green); font-weight: 700; }
+    .diag-out .bad { color: var(--red); font-weight: 700; }
+    .diag-out .fix { color: var(--label); }
+    .howto .cell { gap: 12px; font-size: 16px; }
+    .tenure-cell { flex-wrap: wrap; align-items: flex-start; padding-top: 12px; padding-bottom: 12px; }
+    .tenure-cell .cell-label { padding-top: 7px; }
+    .tenure-box { flex: 1; min-width: 220px; }
+    .req { color: var(--red); font-weight: 700; }
+    .tenure-hint { font-size: 13px; font-weight: 600; color: var(--accent-text); margin: 6px 0 6px; display: flex; align-items: center; gap: 6px; }
+    .tenure-hint::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex: none; animation: hintpulse 1.4s infinite; }
+    .tenure-cell.done .tenure-hint { color: var(--green); }
+    .tenure-cell.done .tenure-hint::before { background: var(--green); animation: none; }
+    @keyframes hintpulse { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+    .seg { display: flex; background: var(--fill); border-radius: 10px; padding: 2px; gap: 2px; }
+    .tenure-cell:not(.done) .seg { background: var(--tint); box-shadow: inset 0 0 0 1.5px var(--accent); }
+    .tenure-cell.need .seg { box-shadow: inset 0 0 0 2px var(--red); background: var(--red-tint); animation: shake .35s ease; }
+    .tenure-cell.need .tenure-hint { color: var(--red); }
+    @keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+    .seg button { flex: 1; min-height: 38px; border-radius: 8px; background: transparent; font-size: 14px; font-weight: 600; color: var(--label); padding: 4px 6px; line-height: 1.25; }
+    .seg button[aria-checked="true"] { background: var(--surface); color: var(--accent-text); box-shadow: 0 3px 8px rgba(0,0,0,.12), 0 1px 1px rgba(0,0,0,.04); }
+    .level-chip { display: inline-block; font-size: 13px; font-weight: 700; color: var(--accent-text); background: var(--tint); border-radius: 999px; padding: 2px 10px; margin-top: 8px; }
+    .must-tag { display: inline-block; margin-left: 6px; font-size: 11px; font-weight: 700; color: var(--red); background: var(--red-tint); border-radius: 999px; padding: 1px 7px; vertical-align: 2px; }
+    .howto .n { width: 26px; height: 26px; border-radius: 50%; flex: none; display: grid; place-items: center; background: var(--tint); color: var(--accent-text); font-weight: 700; font-size: 14px; }
+    .nw { white-space: nowrap; }
+    .gold-card { margin-top: 8px; padding: 10px 14px 12px; }
+    .gold-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+    .gold-badge { font-size: 13px; font-weight: 700; color: var(--accent-text); background: var(--tint); border-radius: 999px; padding: 2px 10px; }
+    .gold-unit { font-size: 12px; color: var(--label-2); }
+    .gold-prices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .gold-prices > div { display: flex; flex-direction: column; align-items: flex-start; padding: 0 8px; box-shadow: inset var(--hair) 0 0 var(--sep); }
+    .gold-prices > div:first-child { padding-left: 0; box-shadow: none; }
+    .gk { font-size: 12px; color: var(--label-2); }
+    .gv { font-size: 17px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .price-list { padding: 12px 16px 12px 34px; color: var(--label); font-size: 15px; line-height: 1.6; margin: 0; }
+    .pc-row { padding: 12px 16px; box-shadow: inset 0 calc(var(--hair) * -1) 0 var(--sep); }
+    .pc-row:last-child { box-shadow: none; }
+    .pc-head { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; }
+    .pc-mark { width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: 14px; flex: none; }
+    .pc-mark.ok { background: var(--green-tint); color: var(--green); }
+    .pc-mark.bad { background: var(--red-tint); color: var(--red); }
+    .pc-quote { margin: 6px 0 0 34px; font-size: 14px; color: var(--label-2); line-height: 1.5; }
+    .pc-calc { margin: 8px 0 0 34px; padding: 8px 12px; background: var(--fill); border-radius: 10px; font-size: 14px; line-height: 1.7; font-variant-numeric: tabular-nums; }
+    .pc-total { font-weight: 700; color: var(--label); }
+    .pc-mark.unclear { background: var(--tint); color: var(--accent-text); }
+    .pc-row.info { opacity: .78; }
+    .pc-stage { display: inline-block; margin: 6px 0 0 34px; font-size: 12px; font-weight: 700; border-radius: 999px; padding: 1px 9px; background: var(--fill); color: var(--label-2); }
+    .pc-stage.final { background: var(--tint); color: var(--accent-text); }
+    .pc-note { margin: 6px 0 0 34px; font-size: 14px; line-height: 1.5; }
+    .version-tag { margin: 8px 0 0; text-align: center; font-size: 13px; color: var(--label-2); }
+    .notice {
+      border-radius: var(--r-cell);
+      padding: 12px 16px;
+      margin-top: 16px;
+      background: var(--red-tint); color: var(--red);
+      font-size: 15px;
+    }
+
+    /* ===== Setup ===== */
+    .setup { overflow-y: auto; padding: 0 16px calc(24px + env(safe-area-inset-bottom)); }
+    .setup h1 { font-size: 30px; line-height: 1.3; margin: 20px 0 6px; font-weight: 700; }
+    .lead { color: var(--label-2); margin: 0; }
+    .start-bar {
+      position: sticky;
+      bottom: calc(-24px - env(safe-area-inset-bottom));
+      margin: 20px 0 calc(-24px - env(safe-area-inset-bottom));
+      padding: 14px 0 calc(16px + env(safe-area-inset-bottom));
+      background: linear-gradient(to bottom, rgba(255,248,241,0), var(--bg) 30%);
+    }
+
+    /* ===== Session ===== */
+    .session { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto; min-height: 0; flex: 1; }
+    .session > * { min-width: 0; }
+    .side { padding: 12px 16px 0; }
+    .persona-card { overflow: hidden; }
+    .persona {
+      width: 100%; display: flex; gap: 12px; align-items: center;
+      padding: 12px 14px 12px 16px; background: transparent; text-align: left;
+    }
+    .avatar {
+      width: 44px; height: 44px; border-radius: 50%; flex: none;
+      display: grid; place-items: center;
+      background: var(--tint); color: var(--accent-text);
+      font-weight: 700; font-size: 19px;
+    }
+    .persona-main { min-width: 0; flex: 1; }
+    .persona-name { font-weight: 700; font-size: 17px; line-height: 1.4; }
+    .persona-sub { display: block; font-size: 15px; color: var(--label-2); line-height: 1.45; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .persona-card.open .persona-sub { display: none; }
+    .turns {
+      white-space: nowrap;
+      font-size: 13px; font-weight: 600; color: var(--accent-text);
+      background: var(--tint); border-radius: 999px; padding: 2px 10px;
+    }
+    .chev { flex: none; color: #B0B0B5; transition: transform .2s ease; }
+    .persona-card.open .chev { transform: rotate(90deg); }
+    .persona-details { display: none; }
+    .persona-card.open .persona-details { display: block; }
+    .pd-row { position: relative; display: flex; gap: 12px; padding: 9px 16px; font-size: 15px; line-height: 1.5; }
+    .pd-row::before { content: ""; position: absolute; top: 0; left: 16px; right: 0; border-top: var(--hair) solid var(--sep); }
+    .pd-key { flex: none; width: 64px; color: var(--label-2); }
+    .pd-val { min-width: 0; overflow-wrap: anywhere; }
+    .mission-wrap { display: none; }
+
+    .chat {
+      position: relative; z-index: 0;
+      overflow-y: auto;
+      padding: 14px 16px 16px;
+      display: flex; flex-direction: column; gap: 8px;
+      overscroll-behavior: contain;
+      /* messages fade out under the customer card instead of being cut by a hard edge */
+      -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 14px);
+      mask-image: linear-gradient(to bottom, transparent 0, #000 14px);
+    }
+    .chat > * { flex-shrink: 0; }   /* bubbles never squeeze or overlap each other */
+    .msg { max-width: 82%; padding: 9px 14px; border-radius: 20px; font-size: 17px; line-height: 1.5; overflow-wrap: anywhere; }
+    .msg.staff { align-self: flex-end; background: var(--tint-strong); color: var(--label); border-bottom-right-radius: 6px; }
+    .msg.ai { align-self: flex-start; background: var(--surface); color: var(--label); border-bottom-left-radius: 6px; display: flex; gap: 6px; align-items: flex-start; box-shadow: 0 var(--hair) 0 var(--sep); }
+    .msg.ai .txt { flex: 1; }
+    .msg.system { align-self: center; max-width: 92%; text-align: center; color: var(--label-2); font-size: 14px; background: transparent; padding: 2px 8px; }
+    .replay {
+      flex: none; background: transparent;
+      width: 34px; height: 34px; margin: -4px -8px -4px 0; border-radius: 50%;
+      display: grid; place-items: center; color: var(--accent-text);
+    }
+    .replay:active { background: var(--tint); }
+    .replay.retry { width: auto; padding: 0 10px; margin: 0; border-radius: 999px; background: var(--tint); font-size: 13px; font-weight: 600; gap: 4px; display: inline-flex; align-items: center; height: 30px; }
+    .msg.typing { padding: 13px 16px; }
+    .dots { display: inline-flex; gap: 5px; align-items: center; height: 20px; }
+    .dots i { width: 8px; height: 8px; border-radius: 50%; background: #B9B9BE; animation: blink 1.2s infinite ease-in-out; }
+    .dots i:nth-child(2) { animation-delay: .15s; } .dots i:nth-child(3) { animation-delay: .3s; }
+    @keyframes blink { 0%, 80%, 100% { opacity: .25; } 40% { opacity: 1; } }   /* opacity only: no moving layers */
+    .eq { display: inline-flex; gap: 2px; align-items: center; height: 18px; }
+    .eq i { width: 3px; height: 6px; border-radius: 2px; background: var(--accent-text); animation: eq .9s infinite ease-in-out; }
+    .eq i:nth-child(2) { animation-delay: .2s; } .eq i:nth-child(3) { animation-delay: .4s; } .eq i:nth-child(4) { animation-delay: .1s; }
+    @keyframes eq { 0%, 100% { height: 5px; } 50% { height: 17px; } }
+
+    /* Bottom toolbar: translucent with hairline */
+    .controls {
+      position: relative;
+      padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+      background: var(--bg);   /* solid: translucent blur bars leave "ghost" bubbles on iPhone */
+      z-index: 1;
+      box-shadow: 0 calc(var(--hair) * -1) 0 var(--sep);
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .live { min-height: 0; max-height: 4.8em; font-size: 16px; line-height: 1.6; color: var(--label-2); text-align: center; overflow-y: auto; overflow-wrap: anywhere; scrollbar-width: none; }
+    .live::-webkit-scrollbar { display: none; }
+    .live:empty { display: none; }
+    .live strong { color: var(--label); font-weight: 500; }
+    .live .meter { display: inline-flex; align-items: center; gap: 3px; height: 26px; margin-right: 10px; vertical-align: middle; }
+    .live .meter i { display: block; width: 4px; border-radius: 2px; background: var(--red); transition: height .1s linear; }
+    .msg.staff.pending { color: var(--label-2); font-style: italic; }
+    .status { min-height: 20px; font-size: 14px; color: var(--label-2); text-align: center; }
+    .status.error { color: var(--red); }
+    .row { display: flex; gap: 10px; }
+
+    .mic {
+      flex: 1; min-height: 60px;
+      border-radius: 18px;
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      font-size: 19px; font-weight: 700;
+      background: var(--accent); color: #fff;
+      user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+      transition: background-color .2s ease, transform .1s ease;
+    }
+    .mic:active { transform: scale(0.985); }
+    .mic svg { width: 24px; height: 24px; flex: none; }
+    .mic.listening { background: var(--red); animation: pulse 1.4s infinite; }
+    .mic.speaking { background: var(--tint); color: var(--accent-text); }
+    .mic:disabled { background: var(--fill); color: var(--label-2); cursor: default; animation: none; }
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(215,38,30,.4); }
+      70% { box-shadow: 0 0 0 12px rgba(215,38,30,0); }
+      100% { box-shadow: 0 0 0 0 rgba(215,38,30,0); }
+    }
+    .end-btn {
+      flex: none; min-height: 60px; min-width: 92px; padding: 0 14px;
+      border-radius: 18px;
+      background: var(--fill); color: var(--accent-text);
+      font-size: 15px; font-weight: 700; line-height: 1.3;
+    }
+    .end-btn:disabled { color: var(--label-2); opacity: .6; }
+    .retry-btn {
+      align-self: center;
+      background: var(--red-tint); color: var(--red);
+      border-radius: 999px; padding: 6px 16px; min-height: 40px;
+      font-size: 15px; font-weight: 600;
+    }
+
+    /* ===== Result ===== */
+    .result { overflow-y: auto; padding: 0 16px calc(24px + env(safe-area-inset-bottom)); }
+    .score-card { text-align: center; padding: 26px 16px 22px; margin-top: 20px; }
+    .score { font-size: 64px; font-weight: 700; line-height: 1.1; }
+    .verdict { display: inline-block; margin-top: 10px; padding: 3px 14px; border-radius: 999px; font-weight: 700; font-size: 16px; }
+    .verdict.pass { background: var(--green-tint); color: var(--green); }
+    .verdict.fail { background: var(--red-tint); color: var(--red); }
+    .score-sub { color: var(--label-2); font-size: 14px; margin-top: 10px; }
+    .result-steps { list-style: none; margin: 0; padding: 0; --sep-inset: 58px; }
+    .result-steps li { position: relative; display: flex; gap: 12px; padding: 12px 16px; }
+    .mark { width: 30px; height: 30px; border-radius: 50%; flex: none; display: grid; place-items: center; font-weight: 700; margin-top: 1px; }
+    .mark.ok { background: var(--green-tint); color: var(--green); }
+    .mark.no { background: var(--red-tint); color: var(--red); }
+    .step-name { font-weight: 600; }
+    .step-reason { color: var(--label-2); font-size: 15px; }
+    .step-tip { margin-top: 6px; font-size: 15px; background: var(--tint); border-radius: 10px; padding: 7px 10px; }
+    .summary { margin: 0; padding: 12px 16px; }
+    .kw { font-size: 14px; color: var(--label-2); margin: 0; padding: 0 16px 12px 34px; }
+    .kw:empty { display: none; }
+    .kw.lang { padding: 12px 16px 12px 34px; color: var(--label); font-size: 15px; line-height: 1.6; }
+    details summary { cursor: pointer; font-weight: 500; min-height: 50px; display: flex; align-items: center; padding: 0 16px; color: var(--accent-text); list-style: none; }
+    details summary::-webkit-details-marker { display: none; }
+    details summary::after { content: "›"; margin-left: auto; color: #C4C4C7; font-size: 22px; transition: transform .2s; }
+    details[open] summary::after { transform: rotate(90deg); }
+    .transcript { white-space: pre-wrap; font-size: 15px; color: var(--label-2); margin: 0; padding: 0 16px 14px; }
+    .stack { display: flex; flex-direction: column; gap: 10px; margin-top: 24px; }
+
+    /* ===== Feedback on the evaluation ===== */
+    .fb-box { padding: 14px 16px; }
+    .fb-q { font-weight: 600; margin: 0 0 10px; }
+    .fb-thumbs { display: flex; gap: 10px; }
+    .fb-thumbs button { flex: 1; min-height: 52px; border-radius: var(--r-btn); background: var(--tint); color: var(--accent-text); font-size: 17px; font-weight: 600; }
+    .fb-thumbs button:active { background: var(--tint-strong); }
+    .fb-field { margin-top: 16px; }
+    .fb-field:first-child { margin-top: 0; }
+    .fb-label { display: block; font-size: 15px; font-weight: 600; margin-bottom: 6px; }
+    .fb-hint { font-size: 13px; color: var(--label-2); display: flex; justify-content: space-between; margin-top: 4px; }
+    .fb-step { padding: 8px 0; box-shadow: inset 0 calc(var(--hair) * -1) 0 var(--sep); }
+    .fb-step:last-child { box-shadow: none; }
+    .fb-step-name { font-size: 15px; margin-bottom: 6px; }
+    .fb-step-name .mark { display: inline-grid; width: 22px; height: 22px; font-size: 12px; margin-right: 6px; vertical-align: -4px; }
+    .fb-box textarea, .fb-box input[type="text"] {
+      width: 100%; border: var(--hair) solid var(--sep); border-radius: 10px; background: var(--surface);
+      font: inherit; font-size: 17px; padding: 8px 10px; color: var(--label);
+    }
+    .fb-box textarea { min-height: 84px; resize: vertical; }
+    .fb-box .seg.need { box-shadow: inset 0 0 0 2px var(--red); background: var(--red-tint); }
+    .fb-box .btn-primary { margin-top: 18px; }
+    .fb-box .btn-primary:disabled, .fb-thumbs button:disabled { opacity: .5; }
+    .fb-status { font-size: 15px; margin: 10px 0 0; }
+    .fb-status.err { color: var(--red); }
+    .fb-status:empty { display: none; }
+    .fb-thanks { margin: 0; font-weight: 600; color: var(--green); }
+    .fb-retry { margin-top: 10px; min-height: 44px; }
+
+    /* ===== iOS-style alert ===== */
+    dialog.alert {
+      border: none; padding: 0;
+      width: 290px; max-width: 86vw;
+      border-radius: 14px; overflow: hidden;
+      background: rgba(255, 255, 255, 0.94);
+      -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px);
+      color: var(--label);
+      text-align: center;
+    }
+    dialog.alert::backdrop { background: rgba(0, 0, 0, 0.2); }
+    .alert-body { padding: 19px 16px 17px; }
+    .alert-body h2 { margin: 0 0 4px; font-size: 18px; font-weight: 700; line-height: 1.35; }
+    .alert-body p { margin: 0; font-size: 14px; color: var(--label); line-height: 1.45; }
+    .alert-actions { display: flex; box-shadow: inset 0 var(--hair) 0 var(--sep); }
+    .alert-actions button {
+      flex: 1; min-height: 46px; background: transparent;
+      color: var(--accent-text); font-size: 17px;
+    }
+    .alert-actions button + button { box-shadow: inset var(--hair) 0 0 var(--sep); }
+    .alert-actions .strong { font-weight: 700; }
+    .alert-actions button:active { background: rgba(0,0,0,.05); }
+
+    /* ===== Tablet landscape / desktop ===== */
+    @media (min-width: 900px) {
+      .session { grid-template-columns: 340px minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; }
+      .side { grid-row: 1 / span 2; padding: 16px 0 16px 20px; overflow-y: auto; }
+      .persona { pointer-events: none; }
+      .chev { display: none; }
+      .persona-card .persona-sub { display: none; }
+      .persona-card .persona-details { display: block; }
+      .mission-wrap { display: block; }
+      .chat { grid-column: 2; padding: 20px 24px; }
+      .controls { grid-column: 2; padding-left: 24px; padding-right: 24px; background: transparent; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
+      .msg { max-width: 72%; }
+    }
+    @media (min-width: 600px) and (max-width: 899px) {
+      .side { padding: 16px 24px 0; }
+      .chat, .controls { padding-left: 24px; padding-right: 24px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .tenure-hint::before, .tenure-cell.need .seg { animation: none !important; }
+      .mic.listening, .dots i, .eq i { animation: none; }
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="6.2 -1.6 58.6 58.6" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Aurora"><path d="M32.7278 19.083L30.0786 21.734L36.43 27.9966C36.5443 28.0703 36.6595 28.1506 36.7549 28.2526L41.36 32.8558L42.3517 33.8352L42.3441 33.8399L43.8789 35.3756C44.5957 36.0924 44.5957 37.2645 43.8789 37.9804L36.7549 45.0996C36.04 45.8202 34.8679 45.8202 34.1464 45.0996L27.03 37.9804C26.3112 37.2654 26.3112 36.0924 27.03 35.3756L28.4589 33.9448L23.1653 28.6474L17.8547 33.9542C16.3596 35.4521 16.3596 37.901 17.8547 39.4074L32.7287 54.2739C34.2285 55.7737 36.6794 55.7737 38.1791 54.2739L53.0522 39.4074C54.5511 37.902 54.5511 35.453 53.0522 33.9542L38.1791 19.0839C36.6794 17.5785 34.2285 17.5785 32.7287 19.0839L32.7278 19.083Z" fill="url(#paint0_radial_1960_7402)"/>
+<mask id="mask0_1960_7402" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="16" y="17" width="39" height="39">
+<path d="M32.7278 19.083L30.0786 21.734L36.43 27.9966C36.5443 28.0703 36.6595 28.1506 36.7549 28.2526L41.36 32.8558L42.3517 33.8352L42.3441 33.8399L43.8789 35.3756C44.5957 36.0924 44.5957 37.2645 43.8789 37.9804L36.7549 45.0996C36.04 45.8202 34.8679 45.8202 34.1464 45.0996L27.03 37.9804C26.3112 37.2654 26.3112 36.0924 27.03 35.3756L28.4589 33.9448L23.1653 28.6474L17.8547 33.9542C16.3596 35.4521 16.3596 37.901 17.8547 39.4074L32.7287 54.2739C34.2285 55.7737 36.6794 55.7737 38.1791 54.2739L53.0522 39.4074C54.5511 37.902 54.5511 35.453 53.0522 33.9542L38.1791 19.0839C36.6794 17.5785 34.2285 17.5785 32.7287 19.0839L32.7278 19.083Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_1960_7402)">
+<path opacity="0.62" d="M35.4526 36.6761H55.7346L35.4526 16.3979V36.6761Z" fill="#F8DF8D"/>
+<path opacity="0.29" d="M35.4526 36.676V56.958L55.7346 36.676H35.4526Z" fill="#F8DF8D"/>
+<path opacity="0.12" d="M35.4527 36.6761V16.3979L15.167 36.6761H35.4527Z" fill="#F8DF8D"/>
+</g>
+<path d="M32.7278 1.41907L17.8537 16.2941C16.3587 17.7882 16.3587 20.2437 17.8537 21.7407L32.7278 36.6128C34.2275 38.1136 36.6784 38.1136 38.1782 36.6128L40.8396 33.9467L34.5411 27.736C34.3976 27.6576 34.2748 27.5594 34.1463 27.4404L27.0299 20.3183C26.3112 19.6034 26.3112 18.4313 27.0299 17.7173L34.1463 10.5934C34.8679 9.87279 36.0399 9.87279 36.7549 10.5934L43.8788 17.7173C44.5957 18.4313 44.5957 19.6034 43.8788 20.3183L42.4527 21.7454L47.7444 27.0475L53.0513 21.7407C54.5501 20.2437 54.5501 17.7882 53.0513 16.2941L38.1782 1.41907C36.6784 -0.0788179 34.2275 -0.0788179 32.7278 1.41907Z" fill="url(#paint1_radial_1960_7402)"/>
+<mask id="mask1_1960_7402" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="16" y="0" width="39" height="38">
+<path d="M32.7278 1.41907L17.8537 16.2941C16.3587 17.7882 16.3587 20.2437 17.8537 21.7407L32.7278 36.6128C34.2275 38.1136 36.6784 38.1136 38.1782 36.6128L40.8396 33.9467L34.5411 27.736C34.3976 27.6576 34.2748 27.5594 34.1463 27.4404L27.0299 20.3183C26.3112 19.6034 26.3112 18.4313 27.0299 17.7173L34.1463 10.5934C34.8679 9.87279 36.0399 9.87279 36.7549 10.5934L43.8788 17.7173C44.5957 18.4313 44.5957 19.6034 43.8788 20.3183L42.4527 21.7454L47.7444 27.0475L53.0513 21.7407C54.5501 20.2437 54.5501 17.7882 53.0513 16.2941L38.1782 1.41907C36.6784 -0.0788179 34.2275 -0.0788179 32.7278 1.41907Z" fill="white"/>
+</mask>
+<g mask="url(#mask1_1960_7402)">
+<path opacity="0.62" d="M35.4526 19.0047H55.7346L35.4526 -1.27441V19.0047Z" fill="#F8DF8D"/>
+<path opacity="0.29" d="M35.4526 19.0046V39.2875L55.7346 19.0046H35.4526Z" fill="#F8DF8D"/>
+<path opacity="0.12" d="M35.4527 19.0047V-1.27441L15.167 19.0047H35.4527Z" fill="#F8DF8D"/>
+</g>
+<path d="M8.87964 74.569H4.38597L3.5983 76.457C3.39997 76.9188 3.29986 77.2663 3.29986 77.5015C3.29986 77.6857 3.3858 77.8453 3.5558 77.9851C3.7258 78.123 4.0913 78.2117 4.65136 78.2486V78.5772H0.989746V78.2486C1.47236 78.1607 1.78497 78.0474 1.92663 77.9086C2.21563 77.6233 2.53863 77.0482 2.89469 76.184L6.98414 66.3108H7.29108L11.3361 76.2945C11.6563 77.0926 11.9491 77.6101 12.2154 77.8481C12.4808 78.0852 12.852 78.2202 13.328 78.2495V78.5782H8.73797V78.2495C9.2083 78.2268 9.52186 78.1485 9.68052 78.0125C9.84013 77.8774 9.91947 77.7112 9.91947 77.5128C9.91947 77.2569 9.80708 76.8508 9.58041 76.2945L8.87775 74.57L8.87964 74.569ZM8.64447 73.9117L6.6753 69.0657L4.6523 73.9117H8.64447Z" fill="#F2DC80"/>
+<path d="M20.4209 66.5385V66.1995H24.5415V66.5385H24.1051C23.6433 66.5385 23.291 66.7435 23.0502 67.1505C22.9302 67.3394 22.8698 67.7767 22.8698 68.4642V73.4821C22.8698 74.7212 22.7536 75.6826 22.5241 76.3655C22.2927 77.0492 21.8375 77.6357 21.1604 78.1268C20.4832 78.617 19.5614 78.8635 18.3979 78.8635C17.1276 78.8635 16.1652 78.6302 15.5088 78.1618C14.8524 77.6933 14.3849 77.0625 14.1082 76.2701C13.924 75.7261 13.8315 74.7108 13.8315 73.2224V68.3972C13.8315 67.635 13.7342 67.1335 13.5387 66.8955C13.3441 66.6575 13.0268 66.5385 12.5857 66.5385H12.1494V66.1995H17.1748V66.5385H16.7281C16.2455 66.5385 15.9007 66.701 15.6949 67.0249C15.5532 67.2459 15.4814 67.7011 15.4814 68.3972V73.7777C15.4814 74.2612 15.5239 74.8128 15.6051 75.4314C15.6854 76.0519 15.8365 76.5355 16.0566 76.8821C16.2757 77.2296 16.5902 77.5158 16.9991 77.7434C17.4071 77.9691 17.9058 78.0825 18.4942 78.0825C19.2535 78.0825 19.9335 77.9059 20.5332 77.5498C21.132 77.1947 21.5419 76.7423 21.762 76.1907C21.982 75.6392 22.0925 74.7108 22.0925 73.4056V68.3981C22.0925 67.6199 22.0132 67.1373 21.8583 66.9484C21.6382 66.6755 21.3077 66.5395 20.8676 66.5395H20.4209V66.5385Z" fill="#F2DC80"/>
+<path d="M36.5917 78.5783H33.4949L29.5556 72.7379C29.2647 72.7445 29.0267 72.7483 28.8426 72.7483C28.7708 72.7483 28.6943 72.7464 28.6083 72.7426C28.5224 72.7388 28.4346 72.7379 28.342 72.7379V76.3674C28.342 77.1541 28.4204 77.6414 28.5762 77.8341C28.7953 78.1014 29.1221 78.2355 29.5556 78.2355H30.0127V78.5783H25.0317V78.2355H25.4681C25.9573 78.2355 26.3077 78.0627 26.5221 77.7189C26.642 77.529 26.7025 77.0776 26.7025 76.3683V68.2933C26.7025 67.5085 26.6241 67.0183 26.4682 66.8275C26.2406 66.5527 25.9072 66.4148 25.4681 66.4148H25.0317V66.071H29.2676C30.5029 66.071 31.4134 66.1693 31.998 66.3638C32.5826 66.5593 33.0812 66.9144 33.4892 67.4348C33.8963 67.9533 34.0993 68.5729 34.0993 69.2907C34.0993 70.0613 33.868 70.73 33.4042 71.2948C32.9386 71.8605 32.2161 72.2609 31.2367 72.498L33.6309 76.0822C34.1853 76.9067 34.6585 77.4544 35.0532 77.7245C35.4471 77.9965 35.9599 78.1665 36.5908 78.2355V78.5783H36.5917ZM28.342 72.1523C28.4487 72.1523 28.5432 72.1552 28.6254 72.158C28.7056 72.1627 28.7717 72.1637 28.8208 72.1637C29.9287 72.1637 30.7626 71.9049 31.3274 71.3854C31.8922 70.865 32.1736 70.2087 32.1736 69.4163C32.1736 68.6239 31.947 68.0015 31.4927 67.5142C31.0384 67.0249 30.4349 66.7813 29.6822 66.7813C29.3554 66.7813 28.9087 66.8389 28.342 66.9532V72.1523Z" fill="#F2DC80"/>
+<path d="M41.6811 65.7971C43.1856 65.7971 44.4908 66.4252 45.5977 67.6803C46.7065 68.9346 47.2599 70.5023 47.2599 72.3818C47.2599 74.2612 46.7027 75.9216 45.5873 77.1966C44.4738 78.4706 43.1251 79.1081 41.5413 79.1081C39.9575 79.1081 38.6022 78.4867 37.5123 77.2438C36.4224 75.999 35.8784 74.3868 35.8784 72.4063C35.8784 70.4258 36.5074 68.7391 37.7626 67.4641C38.8553 66.3525 40.1605 65.7981 41.6801 65.7981L41.6811 65.7971ZM41.5205 66.4837C40.4769 66.4837 39.642 66.9078 39.0187 67.755C38.2301 68.8033 37.8372 70.3418 37.8372 72.3704C37.8372 74.3991 38.2452 76.0415 39.0621 77.1597C39.6779 78.0163 40.4986 78.4432 41.5205 78.4432C42.6142 78.4432 43.5161 77.9757 44.2292 77.0445C44.9422 76.1105 45.3002 74.6437 45.3002 72.6377C45.3002 70.4551 44.9064 68.8316 44.1178 67.7663C43.4925 66.9106 42.6274 66.4837 41.5196 66.4837H41.5205Z" fill="#F2DC80"/>
+<path d="M57.7055 78.5783H55.8166L51.8764 72.7983C51.5855 72.8049 51.3485 72.8087 51.1624 72.8087C51.0925 72.8087 51.0141 72.8068 50.9282 72.803C50.8432 72.7983 50.7544 72.7983 50.6628 72.7983V76.3909C50.6628 77.1692 50.7412 77.6527 50.897 77.8416C51.1161 78.106 51.4438 78.2392 51.8755 78.2392H52.3335V78.5783H47.3516V78.2392H47.7879C48.2771 78.2392 48.6294 78.0683 48.8419 77.7283C48.9628 77.5403 49.0223 77.0927 49.0223 76.3909V68.3981C49.0223 67.6208 48.9439 67.1363 48.7881 66.9465C48.5605 66.6735 48.228 66.5375 47.7879 66.5375H47.3516V66.1985H51.5874C52.8237 66.1985 53.7322 66.2948 54.3187 66.4884C54.9043 66.6811 55.402 67.0334 55.81 67.5472C56.2171 68.0609 56.422 68.6729 56.422 69.3832C56.422 70.1472 56.1887 70.8083 55.7241 71.3674C55.2594 71.9265 54.536 72.3223 53.5566 72.5574L55.9517 76.1057C56.5061 76.9227 57.0746 77.7528 57.4694 78.021C57.5761 78.0938 57.5752 78.106 57.7405 78.2024L57.7461 78.5783M50.6628 72.2193C50.7695 72.2193 50.863 72.2193 50.9442 72.225C51.0264 72.2278 51.0916 72.2297 51.1416 72.2297C52.2495 72.2297 53.0853 71.9738 53.6491 71.4609C54.2139 70.9453 54.4953 70.2955 54.4953 69.5097C54.4953 68.7239 54.2677 68.1119 53.8144 67.6274C53.3601 67.1439 52.7566 66.903 52.0058 66.903C51.6771 66.903 51.2304 66.9607 50.6628 67.073V72.2193Z" fill="#F2DC80"/>
+<path d="M58.035 78.2042C58.2692 78.1862 58.3429 78.1758 58.5034 78.0002C58.7792 77.6989 59.1287 77.0482 59.4838 76.184L63.5723 66.3108H63.8802L67.9262 76.2945C68.2463 77.0926 68.5382 77.6101 68.8045 77.8481C69.0708 78.0852 69.442 78.2202 69.917 78.2495V78.5782H65.3289V78.2495C65.7974 78.2268 66.1109 78.1485 66.2706 78.0125C66.4302 77.8774 66.5095 77.7112 66.5095 77.5128C66.5095 77.2569 66.3962 76.8508 66.1695 76.2945L65.4659 74.57H60.9732L60.1846 76.4579C59.9862 76.9197 59.888 77.2673 59.888 77.5025C59.888 77.6866 59.9721 77.8462 60.143 77.986C60.313 78.1239 60.6794 78.2127 61.2404 78.2495V78.5782H58.0303L58.0359 78.2042H58.035ZM65.2317 73.9117L63.2625 69.0657L61.2395 73.9117H65.2317Z" fill="#F2DC80"/>
+<defs>
+<radialGradient id="paint0_radial_1960_7402" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(44.6627 20.204) scale(37.1639 37.1639)">
+<stop stop-color="#EEEBB0"/>
+<stop offset="0.05" stop-color="#F1E395"/>
+<stop offset="0.17" stop-color="#F8D35B"/>
+<stop offset="0.26" stop-color="#FDC936"/>
+<stop offset="0.31" stop-color="#FFC629"/>
+<stop offset="0.44" stop-color="#FFA81F"/>
+<stop offset="0.7" stop-color="#FF770E"/>
+<stop offset="0.89" stop-color="#FF5803"/>
+<stop offset="1" stop-color="#FF4D00"/>
+</radialGradient>
+<radialGradient id="paint1_radial_1960_7402" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(56.4815 11.5114) scale(74.953 74.953)">
+<stop stop-color="#EEEBB0"/>
+<stop offset="0.05" stop-color="#F1E395"/>
+<stop offset="0.17" stop-color="#F8D35B"/>
+<stop offset="0.26" stop-color="#FDC936"/>
+<stop offset="0.31" stop-color="#FFC629"/>
+<stop offset="0.44" stop-color="#FFA81F"/>
+<stop offset="0.7" stop-color="#FF770E"/>
+<stop offset="0.89" stop-color="#FF5803"/>
+<stop offset="1" stop-color="#FF4D00"/>
+</radialGradient>
+</defs></svg>
+      <div class="brand-text"><span class="nw">ระบบทดสอบมาตรฐาน</span><wbr><span class="nw">บริการลูกค้า</span></div>
+    </div>
+    <button class="chip-btn" id="voiceBtn" type="button" aria-label="เปลี่ยนโหมดเสียง">🔊 เสียง AI</button>
+  </header>
+
+  <!-- 1. Setup -->
+  <section class="screen setup" id="setupScreen">
+    <div class="wrap">
+      <h1><span class="nw">สอบมาตรฐาน</span><wbr><span class="nw">บริการหน้าร้าน</span></h1>
+      <p class="lead">คุยกับลูกค้าจำลองด้วยเสียง เหมือนลูกค้าเดินเข้าร้านจริง แล้วรับผลประเมินตามขั้นตอนการขาย</p>
+
+      <div class="notice" id="browserNotice" hidden></div>
+
+      <div id="diagPanel" hidden>
+        <div class="group-title">ตรวจการตั้งค่า (สำหรับผู้ดูแล)</div>
+        <div class="group diag-box">
+          <p class="diag-help">ทดสอบทุกโมเดลใน CHAT_MODELS, EVAL_MODELS และทุก API key ด้วยคำขอสั้นมาก (ค่าใช้จ่ายแทบเป็นศูนย์) การตรวจเสียงจะใช้โควตาเสียง 1 ครั้งต่อโมเดล</p>
+          <div class="diag-actions">
+            <button class="btn-secondary" id="diagTextBtn" type="button">ตรวจโมเดลข้อความ + key</button>
+            <button class="btn-secondary" id="diagAllBtn" type="button">ตรวจรวมโมเดลเสียง</button>
+          </div>
+          <div id="diagOut" class="diag-out"></div>
+        </div>
+      </div>
+
+      <div class="group-title">ข้อมูลพนักงาน</div>
+      <div class="group">
+        <label class="cell">
+          <span class="cell-label">รหัสพนักงาน</span>
+          <input id="staffId" autocomplete="off" inputmode="numeric" pattern="[0-9]*" enterkeyhint="next" placeholder="ตัวเลขเท่านั้น เช่น 1104777">
+        </label>
+        <label class="cell">
+          <span class="cell-label">ชื่อ-นามสกุล</span>
+          <input id="staffName" autocomplete="name" enterkeyhint="done" placeholder="ชื่อ นามสกุล">
+        </label>
+        <div class="cell tenure-cell" id="tenureCell">
+          <span class="cell-label">อายุงาน <span class="req">*</span></span>
+          <div class="tenure-box">
+          <div class="tenure-hint" id="tenureHint">แตะเลือกอายุงานของคุณ 1 ข้อ</div>
+          <div class="seg" role="radiogroup" aria-label="อายุงาน (จำเป็นต้องเลือก)" aria-describedby="tenureHint" id="levelSeg">
+            <button type="button" role="radio" aria-checked="false" data-level="1">ต่ำกว่า 6 เดือน</button>
+            <button type="button" role="radio" aria-checked="false" data-level="2">6 เดือน–2 ปี</button>
+            <button type="button" role="radio" aria-checked="false" data-level="3">มากกว่า 2 ปี</button>
+          </div>
+          </div>
+        </div>
+        <label class="cell">
+          <span>จำข้อมูลไว้ในเครื่องนี้</span>
+          <input type="checkbox" role="switch" class="switch" id="rememberMe" checked>
+        </label>
+        <label class="cell">
+          <span>ส่งอัตโนมัติเมื่อหยุดพูด</span>
+          <input type="checkbox" role="switch" class="switch" id="autoSend">
+        </label>
+      </div>
+      <p class="group-footer">เมื่อเปิด ระบบจะส่งให้เองหลังหยุดพูดประมาณ 2 วินาที ถ้าปิด ให้แตะปุ่มไมค์อีกครั้งเมื่อพูดจบ</p>
+
+      <div class="group-title">วิธีใช้</div>
+      <div class="group howto">
+        <div class="cell"><span class="n">1</span>เลือกอายุงาน แล้วแตะ "เริ่มสอบ" ระบบจะเลือกลูกค้าตามระดับให้ 1 คน</div>
+        <div class="cell"><span class="n">2</span>แตะปุ่มไมค์แล้วพูด พูดจบแตะอีกครั้งเพื่อส่ง</div>
+        <div class="cell"><span class="n">3</span>คุยจนจบการขาย แล้วแตะ "จบและดูผล"</div>
+      </div>
+
+      <div class="start-bar">
+        <button class="btn-primary" id="startBtn" type="button">เริ่มสอบ</button>
+        <p class="version-tag" id="versionTag">เวอร์ชัน 4.8.0</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Session -->
+  <section class="screen session" id="sessionScreen" hidden>
+    <aside class="side">
+      <div class="group persona-card open" id="personaCard">
+        <button class="persona" id="personaToggle" type="button" aria-expanded="true" aria-controls="personaDetails">
+          <span class="avatar" id="pAvatar" aria-hidden="true">?</span>
+          <span class="persona-main">
+            <span class="persona-name" id="pName" style="display:block">ลูกค้า</span>
+            <span class="persona-sub" id="pSub"></span>
+          </span>
+          <span class="turns" id="turnCount">0 รอบ</span>
+          <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+        </button>
+        <div class="persona-details" id="personaDetails">
+          <div class="pd-row"><span class="pd-key">โปรไฟล์</span><span class="pd-val" id="pdProfile">-</span></div>
+          <div class="pd-row"><span class="pd-key">อยากซื้อ</span><span class="pd-val" id="pdIntent">-</span></div>
+          <div class="pd-row"><span class="pd-key">นิสัย</span><span class="pd-val" id="pdPersonality">-</span></div>
+        </div>
+      </div>
+      <div class="group gold-card" id="goldCard" hidden>
+        <div class="gold-head"><span class="gold-badge">ราคาทอง</span><span class="gold-unit">ต่อทองหนัก 1 บาท</span></div>
+        <div class="gold-prices">
+          <div><span class="gk">ขาย</span><span class="gv" id="gSell">-</span></div>
+          <div><span class="gk">รับซื้อ</span><span class="gv" id="gBuy">-</span></div>
+          <div><span class="gk">ขายฝาก</span><span class="gv" id="gPawn">-</span></div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="chat" id="chatBox" role="log" aria-live="polite"></div>
+
+    <div class="controls">
+      <div class="live" id="liveText"></div>
+      <button class="retry-btn" id="retryBtn" type="button" hidden>ส่งประโยคเดิมอีกครั้ง</button>
+      <div class="row">
+        <button class="mic" id="micBtn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v4"/></svg>
+          <span id="micLabel">แตะเพื่อพูด</span>
+        </button>
+        <button class="end-btn" id="endBtn" type="button">จบและ<br>ดูผล</button>
+      </div>
+      <div class="status" id="statusText" role="status"></div>
+    </div>
+  </section>
+
+  <!-- 3. Result -->
+  <section class="screen result" id="resultScreen" hidden>
+    <div class="wrap">
+      <div class="group score-card">
+        <div class="score" id="scoreValue">0%</div>
+        <div class="verdict" id="verdict"></div>
+        <div class="score-sub" id="scoreSub"></div>
+      </div>
+
+      <div class="group-title">ผลรายขั้นตอน</div>
+      <ul class="group result-steps" id="resultSteps"></ul>
+
+      <div id="priceWrap" hidden>
+        <div class="group-title">การคำนวณราคา</div>
+        <div class="group" id="priceList"></div>
+        <p class="group-footer">ยอดสุดท้ายที่แจ้งลูกค้าตอนคิดเงินต้องถูกต้อง ถ้าผิด = ไม่ผ่านการสอบ ส่วนราคาระหว่างคุยแสดงไว้ให้ทบทวนเท่านั้น บอกยอดรวมหรือแยกค่าทองกับค่ากำเหน็จก็ได้ (อ้างอิงราคาขายจากการ์ดราคาทองระหว่างสอบ ไม่ตรวจค่าธรรมเนียมบัตรและโปรโมชัน)</p>
+      </div>
+
+      <div id="langWrap" hidden>
+        <div class="group-title">ข้อควรระวังด้านภาษาและมารยาท</div>
+        <div class="group"><ul class="kw lang" id="langList"></ul></div>
+        <p class="group-footer">ไม่มีผลต่อคะแนน 5 ขั้นตอน แต่ควรปรับก่อนเจอลูกค้าจริง</p>
+      </div>
+
+      <div class="group-title">สรุปจากกรรมการ</div>
+      <div class="group">
+        <p class="summary" id="summaryText"></p>
+        <ul class="kw" id="keywordList"></ul>
+      </div>
+
+      <div id="fbWrap">
+        <div class="group-title" id="fbTitle">ความเห็นต่อผลประเมิน</div>
+        <!-- staff (default): one tap -->
+        <div class="group fb-box" id="fbStaff">
+          <p class="fb-q" id="fbStaffQ">ผลประเมินนี้ยุติธรรมไหม?</p>
+          <div class="fb-thumbs" role="group" aria-labelledby="fbStaffQ">
+            <button type="button" data-overall="fair">👍 ยุติธรรม</button>
+            <button type="button" data-overall="unfair">👎 ไม่ยุติธรรม</button>
+          </div>
+        </div>
+        <!-- area supervisor (?reviewer=1) -->
+        <form class="group fb-box" id="fbReviewer" hidden novalidate>
+          <div class="fb-field">
+            <span class="fb-label" id="fbOverallLbl">ภาพรวมผลประเมินของกรรมการ AI</span>
+            <div class="seg" role="radiogroup" aria-labelledby="fbOverallLbl" id="fbOverall">
+              <button type="button" role="radio" aria-checked="false" data-v="accurate">ตรง</button>
+              <button type="button" role="radio" aria-checked="false" data-v="too_strict">เข้มเกินไป</button>
+              <button type="button" role="radio" aria-checked="false" data-v="too_lenient">หลวมเกินไป</button>
+            </div>
+          </div>
+          <div class="fb-field">
+            <span class="fb-label">เห็นด้วยกับผลรายเกณฑ์หรือไม่</span>
+            <div id="fbSteps"></div>
+          </div>
+          <div class="fb-field">
+            <span class="fb-label" id="fbStrictLbl">ความยืดหยุ่นของการให้คะแนน</span>
+            <div class="seg" role="radiogroup" aria-labelledby="fbStrictLbl" id="fbStrict">
+              <button type="button" role="radio" aria-checked="false" data-v="1">1</button>
+              <button type="button" role="radio" aria-checked="false" data-v="2">2</button>
+              <button type="button" role="radio" aria-checked="false" data-v="3">3</button>
+              <button type="button" role="radio" aria-checked="false" data-v="4">4</button>
+              <button type="button" role="radio" aria-checked="false" data-v="5">5</button>
+            </div>
+            <div class="fb-hint"><span>1 = เข้มงวดมาก</span><span>5 = ยืดหยุ่นมาก</span></div>
+          </div>
+          <div class="fb-field">
+            <label class="fb-label" for="fbComment">ความคิดเห็นเพิ่มเติม (ไม่บังคับ)</label>
+            <textarea id="fbComment" maxlength="1000" placeholder="เช่น ข้อ 3 พนักงานเสนอทางเลือกแล้ว ควรผ่าน"></textarea>
+          </div>
+          <div class="fb-field">
+            <label class="fb-label" for="fbName">ชื่อผู้ประเมิน</label>
+            <input type="text" id="fbName" maxlength="80" autocomplete="name" placeholder="ชื่อ-นามสกุล หัวหน้าเขต">
+          </div>
+          <button class="btn-primary" type="submit" id="fbSubmit">ส่งความเห็น</button>
+        </form>
+        <div class="group fb-box" id="fbDone" hidden><p class="fb-thanks" id="fbThanks">ขอบคุณสำหรับความเห็น</p></div>
+        <p class="fb-status group-footer" id="fbStatus" role="status"></p>
+        <button class="btn-secondary fb-retry" id="fbRetry" type="button" hidden>ลองส่งอีกครั้ง</button>
+      </div>
+
+      <div class="group-title">บทสนทนา</div>
+      <div class="group">
+        <details>
+          <summary>ดูบทสนทนาทั้งหมด</summary>
+          <p class="transcript" id="transcriptText"></p>
+        </details>
+      </div>
+
+      <div class="stack">
+        <button class="btn-primary" id="againBtn" type="button">สอบใหม่กับลูกค้าคนใหม่</button>
+        <button class="btn-secondary" id="homeBtn" type="button">กลับหน้าแรก</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<dialog id="confirmDialog" class="alert">
+  <div class="alert-body">
+    <h2>จบการสนทนา?</h2>
+    <p>ระบบจะส่งบทสนทนาให้กรรมการประเมินผล และไม่สามารถคุยต่อในรอบนี้ได้</p>
+  </div>
+  <div class="alert-actions">
+    <button id="cancelEnd" type="button">คุยต่อ</button>
+    <button id="confirmEnd" class="strong" type="button">ส่งประเมิน</button>
+  </div>
+</dialog>
+
+<script>
+(() => {
+  "use strict";
+
+  /* ===================== Config ===================== */
+  // ⚠️ URL ของ Cloudflare Worker. A page file whose name contains "staging"
+  // (index-roleplay-staging.html) talks to the staging Worker and shows a badge;
+  // every other file name uses production exactly as before.
+  const PROD_WORKER_URL = "https://aurora-roleplay-backend.pongporn-lek.workers.dev/";
+  const STAGING_WORKER_URL = "https://aurora-roleplay-backend-staging.pongporn-lek.workers.dev/";
+  const IS_STAGING = /staging/i.test(location.pathname);
+  const WEBHOOK_URL = IS_STAGING ? STAGING_WORKER_URL : PROD_WORKER_URL;
+  const PERSONAS = ["P01", "P02", "P03", "P04", "P05", "P06", "P07", "P08", "P09", "P10"];
+  const MIN_TURNS = 2;
+  const MAX_LISTEN_MS = 60000;
+  const TIMEOUT = { start: 8000, chat: 12000, tts: 20000, evaluate: 30000 };
+  const CHAT_HISTORY_LINES = 30;
+  const DEBUG = new URLSearchParams(location.search).has("debug");
+  const APP_VERSION = "4.8.0";
+  const QS = new URLSearchParams(location.search);
+  // Face lab (S0): camera + MediaPipe Face Landmarker, staging page only, opened with ?face=1.
+  // Nothing of it loads on the production page or without the parameter.
+  const FACE_LAB = IS_STAGING && QS.get("face") === "1";
+  // Text + voice in one request (network only, never touches the mic).
+  // Falls back to chat + tts automatically if the Worker is older. Off: ?combined=0
+  const COMBINED_REQUEST = QS.get("combined") !== "0";
+  const AUTO_SEND_SILENCE_MS = 2000;
+  const MAX_RECORD_MS = 60000;
+  const EARLY_REVEAL_MS = 1200;
+  const VOICE_WAIT_MS = 6000;     // after this the mic is free again (voice may still follow)
+  const LATE_VOICE_MAX_MS = 20000; // a voice later than this after its text is not auto-played   // show reply text this long after it arrives if the voice is still coming
+
+  /* ===================== Elements ===================== */
+  const $ = (id) => document.getElementById(id);
+  const el = {
+    setup: $("setupScreen"), session: $("sessionScreen"), result: $("resultScreen"),
+    staffId: $("staffId"), staffName: $("staffName"), remember: $("rememberMe"), autoSend: $("autoSend"),
+    startBtn: $("startBtn"), notice: $("browserNotice"), voiceBtn: $("voiceBtn"),
+    pAvatar: $("pAvatar"), pName: $("pName"), pSub: $("pSub"), turnCount: $("turnCount"),
+    personaCard: $("personaCard"), personaToggle: $("personaToggle"),
+    pdProfile: $("pdProfile"), pdIntent: $("pdIntent"), pdPersonality: $("pdPersonality"),
+    chat: $("chatBox"), live: $("liveText"), retry: $("retryBtn"),
+    mic: $("micBtn"), micLabel: $("micLabel"), end: $("endBtn"), status: $("statusText"),
+    score: $("scoreValue"), verdict: $("verdict"), scoreSub: $("scoreSub"),
+    resultSteps: $("resultSteps"), summary: $("summaryText"), keywords: $("keywordList"),
+    transcript: $("transcriptText"), again: $("againBtn"), home: $("homeBtn"),
+    dialog: $("confirmDialog"), cancelEnd: $("cancelEnd"), confirmEnd: $("confirmEnd"),
+  };
+
+  /* ===================== Storage (safe) ===================== */
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : v; } catch { return d; } },
+    set(k, v) { try { localStorage.setItem(k, v); } catch {} },
+    del(k) { try { localStorage.removeItem(k); } catch {} },
+  };
+
+  /* ===================== State ===================== */
+  let state = "idle";            // idle | listening | thinking | speaking | busy | cooldown
+  let persona = null;            // public card
+  let personaId = null;
+  let lastPersonaId = null;
+  let sessionId = "";
+  let lines = [];                // ["พนักงาน: ...", "ลูกค้า: ..."]
+  let turns = 0;
+  let turnSeq = 0;               // guards late audio from older turns
+  let failedText = "";
+  let wakeLock = null;
+  let metrics = [];              // per-turn timings, sent with the evaluation
+  let tapAt = 0, lastAuto = false;
+  let combinedUnsupported = false;
+  let failedAudio = null;        // recorder mode: the clip to resend
+  let examTtsModel = null;       // voice model this exam uses; asked for first so the tone stays the same
+  let examLevel = 0;             // 1 / 2 / 3 by tenure (0 = not chosen)
+  let levelLabel = "";
+  let lastTtsModel = null;
+  let micLog = [];               // ?debug=1: what the microphone did
+
+  const VOICE_MODES = [
+    { id: "ai", label: "🔊 เสียง AI" },
+    { id: "device", label: "🗣️ เสียงเครื่อง" },
+    { id: "off", label: "🔇 ปิดเสียง" },
+  ];
+  let voiceMode = store.get("voiceMode", "ai");
+  const REVEAL_WAIT_MS = 7000;   // hold the reply text until its voice is ready (max)
+  const TTS_RETRY_DELAY_MS = 1200;
+  const TTS_COOLDOWN_MS = 20000;   // after a quota error, pause automatic voice requests for 20 s
+  let ttsCooldownUntil = 0;
+
+  /* ===================== Browser support ===================== */
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const isAndroid = /Android/i.test(navigator.userAgent);
+  const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  const isInApp = /Line\/|FBAN|FBAV|Instagram|MicroMessenger/i.test(navigator.userAgent);
+  const canRecord = !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia) && !!(window.AudioContext || window.webkitAudioContext);
+  // iPhone's built-in speech-to-text often stops returning words after the page has
+  // played audio, so on iPhone (and browsers without it) we record and Gemini listens.
+  // Override for testing: ?rec=1 (force recording) / ?rec=0 (force built-in).
+  const USE_RECORDER = canRecord && (QS.get("rec") === "1" || (QS.get("rec") !== "0" && (isIOS || !SR)));
+
+  if (!SR && !USE_RECORDER) {
+    el.notice.hidden = false;
+    el.notice.textContent = isIOS
+      ? "เบราว์เซอร์นี้ยังใช้ไมค์กับระบบนี้ไม่ได้ กรุณาเปิดด้วย Safari (iOS 14.5 ขึ้นไป) หรือ Chrome"
+      : "เบราว์เซอร์นี้ยังใช้ไมค์กับระบบนี้ไม่ได้ กรุณาเปิดด้วย Google Chrome หรือ Microsoft Edge";
+  }
+
+  /* ===================== Face lab (S0, staging only) ===================== */
+  // Measures, never judges: counts smiling / face-visible / looking-away frames per exam phase
+  // and lists events with Thai clock times. Images never leave the phone and nothing is sent
+  // to the Worker yet; the result screen shows a report to copy into the chat.
+  // FACE_CORE_BEGIN (pure functions, loaded by tests/face.test.mjs)
+  const FACE_CFG = {
+    smileMin: 0.5,          // frame counts as smiling (mean of left/right, after a 3-frame median)
+    awayYawDeg: 25,         // head turned sideways
+    awayPitchDeg: 20,       // head tilted up/down (sign checked in S0)
+    gazeMin: 0.6,           // eyeLookOut / eyeLookDown blendshape
+    secondFaceRatio: 0.4,   // a second face counts only if at least 40% of the main face's width
+    eventMinMs: 3000,       // missing / second face / looking away must last this long
+  };
+
+  function faceBlend(classifications) {
+    const out = {};
+    const cats = (classifications && classifications.categories) || [];
+    for (const c of cats) out[c.categoryName] = c.score;
+    return out;
+  }
+
+  // MediaPipe gives { rows, columns, data } with data flattened. Column-major keeps the
+  // translation in data[12..14]; row-major in data[3], [7], [11]. Detect it instead of assuming.
+  function headAngles(m) {
+    const d = m && m.data;
+    if (!d || d.length < 16) return null;
+    const colMajor = Math.abs(d[12]) + Math.abs(d[13]) + Math.abs(d[14]) >= Math.abs(d[3]) + Math.abs(d[7]) + Math.abs(d[11]);
+    const R = (r, c) => (colMajor ? d[c * 4 + r] : d[r * 4 + c]);
+    const deg = 180 / Math.PI;
+    const yaw = Math.atan2(R(0, 2), R(2, 2)) * deg;
+    const pitch = Math.atan2(-R(1, 2), Math.hypot(R(0, 2), R(2, 2))) * deg;
+    return { yaw, pitch, layout: colMajor ? "col" : "row" };
+  }
+
+  function faceWidth(points) {
+    let lo = 1, hi = 0;
+    for (const p of points || []) { if (p.x < lo) lo = p.x; if (p.x > hi) hi = p.x; }
+    return hi > lo ? hi - lo : 0;
+  }
+
+  // One MediaPipe result -> the few numbers we keep. The largest face is the staff.
+  function readFrame(result, cfg) {
+    cfg = cfg || FACE_CFG;
+    const faces = (result && result.faceLandmarks) || [];
+    if (!faces.length) return { faces: 0 };
+    const widths = faces.map(faceWidth);
+    let main = 0;
+    widths.forEach((w, i) => { if (w > widths[main]) main = i; });
+    const others = widths.filter((_, i) => i !== main);
+    const secondRatio = others.length && widths[main] ? Math.max(...others) / widths[main] : 0;
+    const b = faceBlend(result.faceBlendshapes && result.faceBlendshapes[main]);
+    const ang = headAngles(result.facialTransformationMatrixes && result.facialTransformationMatrixes[main]);
+    const avg = (a, z) => ((b[a] || 0) + (b[z] || 0)) / 2;
+    return {
+      faces: faces.length,
+      secondFace: secondRatio >= cfg.secondFaceRatio,
+      secondRatio,
+      smile: avg("mouthSmileLeft", "mouthSmileRight"),
+      cheek: avg("cheekSquintLeft", "cheekSquintRight"),
+      gazeSide: Math.max(b.eyeLookOutLeft || 0, b.eyeLookOutRight || 0),
+      gazeDown: avg("eyeLookDownLeft", "eyeLookDownRight"),
+      yaw: ang ? ang.yaw : null,
+      pitch: ang ? ang.pitch : null,
+      layout: ang ? ang.layout : null,
+    };
+  }
+
+  function isAway(f, cfg) {
+    cfg = cfg || FACE_CFG;
+    return (f.yaw != null && Math.abs(f.yaw) > cfg.awayYawDeg) ||
+      (f.pitch != null && Math.abs(f.pitch) > cfg.awayPitchDeg) ||
+      f.gazeSide > cfg.gazeMin || f.gazeDown > cfg.gazeMin;
+  }
+
+  function newFaceStats() {
+    return { buckets: {}, events: [], runs: {}, recentSmile: [], frames: 0, valid: 0,
+      yaw: [999, -999], pitch: [999, -999], layout: null };
+  }
+
+  // phase: "greet_speak" | "greet_listen" | "greet_idle" | "speak" | "listen" | "idle"
+  function addFaceFrame(st, f, phase, tMs, clock, cfg) {
+    cfg = cfg || FACE_CFG;
+    const b = st.buckets[phase] || (st.buckets[phase] = { frames: 0, valid: 0, smile: 0, smileSum: 0, cheekSum: 0, away: 0 });
+    st.frames++; b.frames++;
+    const valid = f.faces > 0;
+    let away = false;
+    if (valid) {
+      st.valid++; b.valid++;
+      st.recentSmile.push(f.smile);
+      if (st.recentSmile.length > 3) st.recentSmile.shift();
+      const sorted = st.recentSmile.slice().sort((x, y) => x - y);
+      const smooth = sorted[Math.floor((sorted.length - 1) / 2)];   // lower median while < 3 frames
+      if (smooth >= cfg.smileMin) b.smile++;
+      b.smileSum += f.smile; b.cheekSum += f.cheek;
+      away = isAway(f, cfg);
+      if (away) b.away++;
+      if (f.yaw != null) { st.yaw[0] = Math.min(st.yaw[0], f.yaw); st.yaw[1] = Math.max(st.yaw[1], f.yaw); }
+      if (f.pitch != null) { st.pitch[0] = Math.min(st.pitch[0], f.pitch); st.pitch[1] = Math.max(st.pitch[1], f.pitch); }
+      if (f.layout) st.layout = f.layout;
+    }
+    trackRun(st, "missing", !valid, tMs, clock, cfg);
+    trackRun(st, "second_face", valid && f.secondFace, tMs, clock, cfg);
+    trackRun(st, "looking_away", valid && away, tMs, clock, cfg);
+  }
+
+  function trackRun(st, type, on, tMs, clock, cfg) {
+    const r = st.runs[type];
+    if (on && !r) st.runs[type] = { start: tMs, clock, last: tMs };
+    else if (on && r) r.last = tMs;
+    else if (!on && r) { closeRun(st, type, cfg); }
+  }
+
+  function closeRun(st, type, cfg) {
+    const r = st.runs[type];
+    delete st.runs[type];
+    if (!r) return;
+    const ms = r.last - r.start;
+    if (ms >= (cfg || FACE_CFG).eventMinMs) st.events.push({ t: r.clock, type, sec: Math.round(ms / 1000) });
+  }
+
+  function finishFaceStats(st, cfg) {
+    for (const type of Object.keys(st.runs)) closeRun(st, type, cfg);
+    const pct = (n, d) => (d ? Math.round((100 * n) / d) : null);
+    const buckets = {};
+    for (const [k, b] of Object.entries(st.buckets)) {
+      buckets[k] = {
+        frames: b.frames, valid: b.valid,
+        valid_pct: pct(b.valid, b.frames),
+        smile_pct: pct(b.smile, b.valid),
+        smile_avg: b.valid ? Math.round((100 * b.smileSum) / b.valid) / 100 : null,
+        cheek_avg: b.valid ? Math.round((100 * b.cheekSum) / b.valid) / 100 : null,
+        away_pct: pct(b.away, b.valid),
+      };
+    }
+    const r1 = (x) => (Math.abs(x) === 999 ? null : Math.round(x));
+    return {
+      frames: st.frames, valid_pct: pct(st.valid, st.frames), buckets,
+      events: st.events.slice(0, 50),
+      yaw_range: [r1(st.yaw[0]), r1(st.yaw[1])], pitch_range: [r1(st.pitch[0]), r1(st.pitch[1])],
+      matrix_layout: st.layout,
+    };
+  }
+  // FACE_CORE_END
+
+  const faceLab = (() => {
+    const MP_VER = "1.3.0";   // pinned: never @latest
+    const MP_BASE = "https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@" + MP_VER;
+    const MODEL_URLS = [
+      "https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task",
+      "https://huggingface.co/litert-community/MediaPipe-FaceLandmarker/resolve/main/face_landmarker.task",
+    ];
+    const fps = Math.min(4, Math.max(1, Number(QS.get("fps")) || 2));
+    let lm = null, stream = null, video = null, timer = null, run = 0;
+    let st = newFaceStats(), info = {}, detectMs = [], hiddenAt = 0, startedAt = 0, panel = null;
+
+    function clock() {
+      try { return new Date().toLocaleTimeString("th-TH", { hour12: false, timeZone: "Asia/Bangkok" }); } catch { return ""; }
+    }
+    function phaseNow() {
+      const p = state === "listening" ? "speak" : state === "speaking" ? "listen" : "idle";
+      return (turns < 2 ? "greet_" : "") + p;
+    }
+
+    async function load() {
+      const t0 = performance.now();
+      const { FaceLandmarker, FilesetResolver } = await import(MP_BASE + "/vision_bundle.mjs");
+      const files = await FilesetResolver.forVisionTasks(MP_BASE + "/wasm");
+      let lastErr = null;
+      for (const url of MODEL_URLS) {
+        for (const delegate of ["GPU", "CPU"]) {
+          try {
+            const t = await FaceLandmarker.createFromOptions(files, {
+              baseOptions: { modelAssetPath: url, delegate },
+              runningMode: "VIDEO", numFaces: 2,
+              minFaceDetectionConfidence: 0.6, minFacePresenceConfidence: 0.5, minTrackingConfidence: 0.5,
+              outputFaceBlendshapes: true, outputFacialTransformationMatrixes: true,
+            });
+            info.delegate = delegate;
+            info.model = url.includes("huggingface") ? "huggingface" : "googleapis";
+            info.load_ms = Math.round(performance.now() - t0);
+            return t;
+          } catch (e) { lastErr = e; info["fail_" + delegate + "_" + (url.includes("huggingface") ? "hf" : "g")] = String((e && e.message) || e).slice(0, 80); }
+        }
+      }
+      throw lastErr || new Error("model");
+    }
+
+    async function begin() {
+      stop();
+      const my = ++run;
+      st = newFaceStats(); detectMs = []; info = { camera: FACE_LAB ? "starting" : "off", fps_target: FACE_LAB ? fps : 0 };
+      startedAt = performance.now();
+      if (!FACE_LAB) return;
+      showPanel();
+      try {
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) { info.camera = "unsupported"; return; }
+        // Video only, opened once per exam: the microphone keeps its own stream (voice rule 8).
+        stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: "user", width: { ideal: 320 }, height: { ideal: 240 } }, audio: false });
+        if (my !== run) { stream.getTracks().forEach((t) => t.stop()); return; }
+        video = document.createElement("video");
+        video.setAttribute("playsinline", ""); video.muted = true; video.autoplay = true;
+        video.srcObject = stream;
+        video.style.cssText = DEBUG
+          ? "position:fixed;left:8px;bottom:8px;width:96px;height:72px;object-fit:cover;transform:scaleX(-1);border-radius:8px;z-index:60;"
+          : "position:fixed;left:0;bottom:0;width:2px;height:2px;opacity:0;pointer-events:none;";
+        document.body.appendChild(video);
+        try { await video.play(); } catch {}
+        info.camera = "ok";
+        lm = lm || await load();
+        if (my !== run) return;
+        timer = setInterval(sample, Math.round(1000 / fps));
+      } catch (e) {
+        const n = (e && e.name) || "Error";
+        if (info.camera === "ok") info.model = "failed";   // camera worked, MediaPipe did not load
+        else info.camera = n === "NotAllowedError" || n === "SecurityError" ? "denied" : n === "NotFoundError" ? "unsupported" : "error:" + n;
+        info.error = String((e && e.message) || e).slice(0, 120);
+      }
+      renderPanel(null);
+    }
+
+    function sample() {
+      if (!lm || !video || video.readyState < 2 || document.hidden) return;
+      const t0 = performance.now();
+      let res;
+      try { res = lm.detectForVideo(video, t0); } catch (e) { info.detect_error = String((e && e.message) || e).slice(0, 80); return; }
+      detectMs.push(performance.now() - t0);
+      if (detectMs.length > 2000) detectMs.shift();
+      const f = readFrame(res);
+      addFaceFrame(st, f, phaseNow(), t0, clock());
+      renderPanel(f);
+    }
+
+    function stop() {
+      run++;
+      clearInterval(timer); timer = null;
+      try { stream && stream.getTracks().forEach((t) => t.stop()); } catch {}
+      stream = null;
+      if (video) { try { video.remove(); } catch {} video = null; }
+      if (panel) { panel.remove(); panel = null; }
+    }
+
+    function visibility(hidden) {
+      if (!FACE_LAB || el.session.hidden) return;
+      if (hidden) hiddenAt = performance.now();
+      else if (hiddenAt) {
+        st.events.push({ t: clock(), type: "tab_hidden", sec: Math.round((performance.now() - hiddenAt) / 1000) });
+        hiddenAt = 0;
+      }
+    }
+
+    function showPanel() {
+      if (!DEBUG || panel) return;
+      panel = document.createElement("pre");
+      panel.style.cssText = "position:fixed;left:112px;bottom:8px;margin:0;padding:6px 8px;font:11px/1.35 ui-monospace,Menlo,monospace;background:rgba(0,0,0,.72);color:#fff;border-radius:8px;z-index:60;pointer-events:none;white-space:pre;";
+      document.body.appendChild(panel);
+    }
+
+    function renderPanel(f) {
+      if (!panel) return;
+      const avgMs = detectMs.length ? detectMs.reduce((a, b) => a + b, 0) / detectMs.length : 0;
+      const n2 = (x) => (x == null ? "-" : x.toFixed(2));
+      const n0 = (x) => (x == null ? "-" : Math.round(x));
+      panel.textContent = [
+        "cam " + info.camera + " | " + (info.delegate || "…") + " | " + (info.model || "…"),
+        "fps " + fps + " | detect " + avgMs.toFixed(0) + " ms | " + phaseNow(),
+        f ? "faces " + f.faces + (f.faces > 1 ? " (2nd " + n2(f.secondRatio) + ")" : "") : "faces -",
+        f && f.faces ? "smile " + n2(f.smile) + "  cheek " + n2(f.cheek) : "",
+        f && f.faces ? "yaw " + n0(f.yaw) + "°  pitch " + n0(f.pitch) + "° [" + f.layout + "]" : "",
+        f && f.faces ? "gaze side " + n2(f.gazeSide) + "  down " + n2(f.gazeDown) : "",
+      ].filter(Boolean).join("\n");
+    }
+
+    function quantile(arr, q) {
+      if (!arr.length) return null;
+      const s = arr.slice().sort((a, b) => a - b);
+      return Math.round(s[Math.min(s.length - 1, Math.floor(q * s.length))]);
+    }
+
+    function report(turnMetrics) {
+      const reply = (turnMetrics || []).map((m) => m.reply_audio_ms).filter((x) => typeof x === "number");
+      const secs = (performance.now() - startedAt) / 1000;
+      const data = {
+        v: 1, app: APP_VERSION, at: clock(),
+        device: { platform: isIOS ? "ios" : isAndroid ? "android" : "desktop", mic: USE_RECORDER ? "rec" : "sr", ua: navigator.userAgent.slice(0, 160) },
+        camera: info,
+        detect_ms: { avg: detectMs.length ? Math.round(detectMs.reduce((a, b) => a + b, 0) / detectMs.length) : null, p90: quantile(detectMs, 0.9) },
+        fps_real: secs > 0 ? Math.round((10 * st.frames) / secs) / 10 : null,
+        face: finishFaceStats(st),
+        voice: { turns: reply.length, reply_audio_ms_p50: quantile(reply, 0.5), reply_audio_ms_p90: quantile(reply, 0.9) },
+      };
+      const text = JSON.stringify(data);
+      let box = $("faceLabReport");
+      if (!box) {
+        box = document.createElement("div");
+        box.id = "faceLabReport";
+        box.className = "group";
+        box.style.cssText = "padding:14px 16px;margin-bottom:16px;border:2px dashed #c8641e;";
+        el.result.querySelector(".wrap").prepend(box);
+      }
+      const b = data.face.buckets;
+      const sp = (k) => (b[k] && b[k].smile_pct != null ? b[k].smile_pct + "%" : "-");
+      box.innerHTML = "";
+      const h = document.createElement("div");
+      h.style.cssText = "font-weight:700;margin-bottom:6px;";
+      h.textContent = "ผลทดสอบกล้อง (เฉพาะระบบทดสอบ)";
+      const p = document.createElement("div");
+      p.style.cssText = "font-size:14px;line-height:1.6;white-space:pre-line;";
+      p.textContent = FACE_LAB
+        ? "กล้อง: " + info.camera + " | " + (info.delegate || "-") + " | ภาพจริง " + (data.fps_real ?? "-") + "/วิ | ประมวลผล " + (data.detect_ms.avg ?? "-") + " ms\n" +
+          "ยิ้มช่วงทักทาย(ฟัง): " + sp("greet_listen") + " | ยิ้มตอนฟัง: " + sp("listen") + " | ยิ้มตอนพูด: " + sp("speak") + "\n" +
+          "เห็นหน้า " + (data.face.valid_pct ?? "-") + "% | เหตุการณ์ " + data.face.events.length + " | ได้ยินเสียงตอบ (กลาง) " + (data.voice.reply_audio_ms_p50 ?? "-") + " ms"
+        : "ไม่ได้เปิดกล้อง (รอบเทียบ) | ได้ยินเสียงตอบ (กลาง) " + (data.voice.reply_audio_ms_p50 ?? "-") + " ms จาก " + data.voice.turns + " รอบ";
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "btn-secondary";
+      btn.style.cssText = "margin-top:10px;width:100%;min-height:44px;";
+      btn.textContent = "ก๊อปผลทดสอบ";
+      btn.addEventListener("click", async () => {
+        let ok = false;
+        try { await navigator.clipboard.writeText(text); ok = true; } catch {}
+        if (!ok) {
+          const ta = document.createElement("textarea");
+          ta.value = text; document.body.appendChild(ta); ta.select();
+          try { ok = document.execCommand("copy"); } catch {}
+          ta.remove();
+        }
+        btn.textContent = ok ? "ก๊อปแล้ว วางในแชตได้เลย" : "ก๊อปไม่สำเร็จ";
+      });
+      box.append(h, p, btn);
+    }
+
+    if (IS_STAGING) {
+      const badge = document.createElement("div");
+      badge.textContent = "ระบบทดสอบ" + (FACE_LAB ? " · กล้อง" : "");
+      badge.style.cssText = "position:fixed;top:6px;right:6px;z-index:70;padding:3px 10px;border-radius:999px;background:#c8641e;color:#fff;font:600 12px system-ui,sans-serif;pointer-events:none;";
+      document.body.appendChild(badge);
+    }
+
+    return { begin, stop, report, visibility };
+  })();
+
+  /* ===================== Init ===================== */
+  el.staffId.value = store.get("staffId", "");
+  el.staffName.value = store.get("staffName", "");
+  // Tenure (exam level): remembered on this device with the staff details
+  const segBtns = [...document.querySelectorAll("#levelSeg button")];
+  const TENURE_LABEL = { 1: "ต่ำกว่า 6 เดือน", 2: "6 เดือน–2 ปี", 3: "มากกว่า 2 ปี" };
+  function setLevel(n) {
+    examLevel = n;
+    segBtns.forEach((b) => b.setAttribute("aria-checked", String(Number(b.dataset.level) === n)));
+    const cell = $("tenureCell");
+    cell.classList.toggle("done", !!n);
+    cell.classList.remove("need");
+    $("tenureHint").textContent = n ? "เลือกแล้ว: อายุงาน " + TENURE_LABEL[n] + " (แตะเพื่อเปลี่ยนได้)" : "แตะเลือกอายุงานของคุณ 1 ข้อ";
+  }
+  segBtns.forEach((b) => b.addEventListener("click", () => setLevel(Number(b.dataset.level))));
+  setLevel(Number(store.get("level", "0")) || 0);
+  el.autoSend.checked = store.get("autoSend", "0") === "1";
+  el.autoSend.addEventListener("change", () => store.set("autoSend", el.autoSend.checked ? "1" : "0"));
+  renderVoiceBtn();
+  api("start", {}, TIMEOUT.start).catch(() => {}); // warm up the Worker
+  document.addEventListener("visibilitychange", onVisibility);
+  el.staffId.addEventListener("keydown", (e) => { if (e.key === "Enter") el.staffName.focus(); });
+  el.staffName.addEventListener("keydown", (e) => { if (e.key === "Enter") startSession(); });
+  el.startBtn.addEventListener("click", startSession);
+  el.mic.addEventListener("click", onMicTap);
+  el.end.addEventListener("click", askEnd);
+  el.retry.addEventListener("click", () => {
+    if (failedAudio) sendVoice(failedAudio, true);
+    else if (failedText) sendChat(failedText, true);
+  });
+  el.again.addEventListener("click", () => startSession());
+  el.home.addEventListener("click", () => show("setup"));
+  el.voiceBtn.addEventListener("click", cycleVoice);
+  el.personaToggle.addEventListener("click", () => setPersonaOpen(!el.personaCard.classList.contains("open")));
+  el.cancelEnd.addEventListener("click", () => closeDialog(false));
+  el.confirmEnd.addEventListener("click", () => closeDialog(true));
+
+  /* ===================== Gold price card ===================== */
+  // Three reference prices only; the staff work out weights themselves.
+  const fmt = (n) => Math.round(n).toLocaleString("th-TH");
+  function renderGold(g) {
+    const card = $("goldCard");
+    if (!g || !g.ornament_sell) { card.hidden = true; return; }
+    card.hidden = false;
+    $("gSell").textContent = fmt(g.ornament_sell);
+    $("gBuy").textContent = fmt(g.ornament_buy);
+    $("gPawn").textContent = g.pawn ? fmt(g.pawn) : "-";
+  }
+
+  /* ===================== Settings check (?diag=1) ===================== */
+  if (QS.has("diag")) {
+    $("diagPanel").hidden = false;
+    $("diagTextBtn").addEventListener("click", () => runDiag(false));
+    $("diagAllBtn").addEventListener("click", () => runDiag(true));
+  }
+
+  function diagAdvice(r) {
+    const n = String(r.note || "");
+    if (r.ok) return "ใช้ได้";
+    if (r.ok === null) return "ยังไม่ได้ตรวจ";
+    if (r.status === 404 || /not found|not supported for|is not available/i.test(n)) return "ชื่อโมเดลไม่ถูกต้อง หรือโมเดลนี้เลิกให้บริการ: แก้ชื่อหรือลบออกจากรายการ";
+    if (/api key|API_KEY/i.test(n)) return "API key นี้ใช้ไม่ได้: ลบออกจาก GEMINI_API_KEYS หรือสร้างใหม่";
+    if (r.status === 403) return "key หรือโปรเจกต์ไม่มีสิทธิ์ใช้โมเดลนี้ (เช่น ยังไม่ผูก billing)";
+    if (r.status === 429) return "ชนโควตาอยู่ตอนนี้ (ชื่อถูกต้อง) ลองใหม่ภายหลัง";
+    if (r.status === 400) return "Gemini ปฏิเสธคำขอ: ดูรายละเอียดในคอลัมน์ข้อความ";
+    return "ตรวจไม่ผ่าน: ดูรายละเอียดในคอลัมน์ข้อความ";
+  }
+
+  async function runDiag(withTts) {
+    const out = $("diagOut");
+    out.textContent = withTts ? "กำลังตรวจทุกโมเดล รวมเสียง… (ประมาณ 10–40 วินาที)" : "กำลังตรวจโมเดลข้อความและ key… (ประมาณ 5–20 วินาที)";
+    try {
+      const d = await api("diagnose", { tts: withTts }, 90000, 0);
+      const t = document.createElement("table");
+      t.innerHTML = "<thead><tr><th></th><th>ตัวแปร</th><th>โมเดล</th><th>key</th><th>ผล / วิธีแก้</th><th>ข้อความจาก Gemini</th></tr></thead>";
+      const tb = document.createElement("tbody");
+      (d.rows || []).forEach((r) => {
+        const tr = document.createElement("tr");
+        const cells = [
+          r.ok ? "✅" : r.ok === null ? "–" : "❌",
+          r.group, r.model, r.key,
+          diagAdvice(r) + (r.ok ? " (" + r.ms + " ms)" : ""),
+          r.ok ? (r.note || "") : "HTTP " + r.status + " " + (r.note || ""),
+        ];
+        cells.forEach((c, i) => {
+          const td = document.createElement("td");
+          td.textContent = c;
+          if (i === 0) td.className = r.ok ? "ok" : r.ok === null ? "" : "bad";
+          if (i === 2 || i === 5) td.className = "m";
+          if (i === 4) td.className = "fix";
+          tr.appendChild(td);
+        });
+        tb.appendChild(tr);
+      });
+      t.appendChild(tb);
+      out.textContent = "";
+      const sum = document.createElement("p");
+      const bad = (d.rows || []).filter((r) => r.ok === false).length;
+      sum.className = "diag-help";
+      const g = d.gold;
+      sum.textContent = (g ? "ราคาทอง: " + (g.is_example ? "ยังใช้ค่าสมมติ (ตั้ง GOLD_PRICE เพื่อกำหนดเอง) " : g.label + " ") + "รูปพรรณ ขาย " + Math.round(g.ornament_sell).toLocaleString("th-TH") + " / รับซื้อ " + Math.round(g.ornament_buy).toLocaleString("th-TH") + " | " : "") + "จำนวน API key: " + d.keys + " | ไม่ผ่าน " + bad + " รายการ" + (bad ? " (แก้ตามคอลัมน์ \"ผล / วิธีแก้\" แล้วตรวจใหม่)" : " ทุกอย่างพร้อมใช้งาน");
+      out.append(sum, t);
+    } catch (e) {
+      out.textContent = e.status === 400 && /Invalid action/i.test(e.message)
+        ? "Worker ยังเป็นเวอร์ชันเก่า: วาง worker.js ใหม่แล้ว Deploy ก่อน"
+        : "ตรวจไม่สำเร็จ: " + (e.message || e);
+    }
+  }
+
+  /* ===================== Screens ===================== */
+  function show(name) {
+    el.setup.hidden = name !== "setup";
+    el.session.hidden = name !== "session";
+    el.result.hidden = name !== "result";
+    if (name !== "session") releaseWakeLock();
+    if (name !== "session" && IS_STAGING) faceLab.stop();
+  }
+
+  async function startSession() {
+    // Staff ID must be digits: some staff typed their first name here, so their exams
+    // could not be matched to an area. Thai digits and spaces are normalised first.
+    const id = el.staffId.value.replace(/[๐-๙]/g, (d) => String("๐๑๒๓๔๕๖๗๘๙".indexOf(d))).replace(/\s+/g, "");
+    el.staffId.value = id;
+    const name = el.staffName.value.trim();
+    if (id && !/^\d{4,10}$/.test(id)) {
+      el.staffId.focus();
+      el.notice.hidden = false;
+      el.notice.textContent = "รหัสพนักงานต้องเป็นตัวเลขเท่านั้น (เช่น 1104777) ให้กรอกชื่อ-นามสกุลในช่องถัดไป";
+      return;
+    }
+    if (!id || !name || !examLevel) {
+      if (!id || !name) (id ? el.staffName : el.staffId).focus();
+      else {
+        const cell = $("tenureCell");
+        cell.classList.remove("need"); void cell.offsetWidth;   // restart the shake
+        cell.classList.add("need");
+        $("tenureHint").textContent = "กรุณาแตะเลือกอายุงานก่อนเริ่มสอบ";
+        cell.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+      el.notice.hidden = false;
+      el.notice.textContent = !id || !name ? "กรอกรหัสพนักงานและชื่อ-นามสกุลก่อนเริ่มสอบ" : "เลือกอายุงานก่อนเริ่มสอบ";
+      return;
+    }
+    if (!SR && !USE_RECORDER) { el.notice.hidden = false; return; }
+    if (el.remember.checked) { store.set("staffId", id); store.set("staffName", name); store.set("level", String(examLevel)); }
+    else { store.del("staffId"); store.del("staffName"); store.del("level"); }
+    el.notice.hidden = true;
+    if (USE_RECORDER) primeRecorder();   // audio engine must be created inside this tap (iPhone)
+
+    stopAudio();
+    unlockAudio();        // must happen inside this tap (iOS); never on the mic tap
+    requestWakeLock();
+    if (IS_STAGING) faceLab.begin();   // staging only; the camera opens only with ?face=1
+
+    sessionId = (crypto.randomUUID ? crypto.randomUUID() : "SES-" + Date.now());
+    lines = []; turns = 0; failedText = ""; turnSeq++; metrics = []; examTtsModel = null;
+    releaseAudioUrls();
+    setPersonaOpen(true);
+    el.chat.textContent = "";
+    el.retry.hidden = true;
+    el.live.textContent = "";
+    updateTurns();
+
+    personaId = null;
+    persona = null;
+    levelLabel = "";
+    renderPersona(null);
+    renderGold(null);
+    show("session");
+    const mySession = sessionId;
+    setState("busy", "กำลังเตรียมลูกค้าตามระดับของคุณ…");
+    el.micLabel.textContent = "กำลังเตรียมลูกค้า…";
+
+    // The Worker picks a customer from this level's pool (set in PERSONA_LEVELS)
+    let data = null;
+    try { data = await api("start", { level: examLevel, exclude: lastPersonaId }, TIMEOUT.start, 1); } catch {}
+    if (mySession !== sessionId) return;
+    if (!data || !data.persona) {
+      // Older Worker or no connection: pick locally, the exam still works
+      const pool = PERSONAS.filter((p) => p !== lastPersonaId);
+      personaId = pool[Math.floor(Math.random() * pool.length)];
+      try { data = await api("start", { personaId, level: examLevel }, TIMEOUT.start); } catch { data = data || {}; }
+      if (mySession !== sessionId) return;
+    } else {
+      personaId = data.persona.id;
+    }
+    lastPersonaId = personaId;
+    persona = (data && data.persona) || null;
+    levelLabel = (data && data.level_label) || "";
+    renderGold((data && data.gold) || null);
+    renderPersona(persona);
+    const opening = (data && data.opening) || "ลูกค้าเดินเข้ามาในร้านแล้ว แตะปุ่มไมค์แล้วกล่าวทักทายได้เลย";
+    // Exam screen shows just the level the staff chose ("ระดับ 1"); the result screen keeps the full label
+    addSystem((examLevel ? "ระดับ " + examLevel + " | " : "") + opening);
+    setState("idle");
+  }
+
+  function renderPersona(p) {
+    if (!p) {
+      el.pAvatar.textContent = "?";
+      el.pName.textContent = "ลูกค้า";
+      el.pSub.textContent = "กำลังโหลดข้อมูลลูกค้า";
+      el.pdProfile.textContent = "-"; el.pdIntent.textContent = "-"; el.pdPersonality.textContent = "-";
+      return;
+    }
+    const nameNoTitle = String(p.name || "").replace(/^(คุณ|น้อง|เฮีย|ป้า|ลุง)/, "");
+    el.pAvatar.textContent = (nameNoTitle || p.name || "?").charAt(0);
+    el.pName.textContent = p.name || "ลูกค้า";
+    el.pSub.textContent = p.buying_intent ? "อยากซื้อ: " + p.buying_intent : (p.profile || "");
+    el.pdProfile.textContent = p.profile || "-";
+    el.pdIntent.textContent = p.buying_intent || "-";
+    el.pdPersonality.textContent = p.personality || "-";
+  }
+
+  function setPersonaOpen(open) {
+    el.personaCard.classList.toggle("open", open);
+    el.personaToggle.setAttribute("aria-expanded", String(open));
+  }
+
+  function updateTurns() { el.turnCount.textContent = turns + " รอบ"; }
+
+  /* ===================== State machine ===================== */
+  function setState(s, msg, isError) {
+    state = s;
+    el.mic.classList.toggle("listening", s === "listening");
+    el.mic.classList.toggle("speaking", s === "speaking");
+    const labels = {
+      idle: "แตะเพื่อพูด",
+      listening: "แตะเพื่อส่ง",
+      thinking: "ลูกค้ากำลังคิด…",
+      speaking: "แตะเพื่อพูดแทรก",
+      busy: "กำลังประเมินผล…",
+      cooldown: "รอสักครู่…",
+    };
+    el.micLabel.textContent = labels[s] || labels.idle;
+    el.mic.disabled = s === "thinking" || s === "busy" || s === "cooldown";
+    el.end.disabled = s !== "idle" && s !== "speaking";
+    const defaults = {
+      idle: turns === 0 ? "พร้อมแล้ว เริ่มด้วยการทักทายลูกค้า" : "ถึงตาคุณพูด",
+      listening: "กำลังฟัง… พูดจบแล้วแตะปุ่มอีกครั้ง",
+      thinking: "ลูกค้ากำลังคิดคำตอบ",
+      speaking: "ลูกค้ากำลังพูด",
+      busy: "กรรมการกำลังประเมินผล ใช้เวลาประมาณ 5–10 วินาที",
+      cooldown: "",
+    };
+    setStatus(msg !== undefined ? msg : defaults[s], isError);
+  }
+
+  function setStatus(text, isError) {
+    el.status.textContent = text || "";
+    el.status.classList.toggle("error", !!isError);
+  }
+
+  function onMicTap(e) {
+    e.preventDefault();
+    // No audio playback here: starting media in the same tap as the mic can
+    // block speech capture on phones.
+    if (USE_RECORDER) {
+      if (state === "listening") stopRecording(false);
+      else if (state === "idle" || state === "speaking") startRecording();
+      return;
+    }
+    if (state === "listening") stopListening();
+    else if (state === "idle" || state === "speaking") startListening();
+  }
+
+  /* ===================== Speech recognition ===================== */
+  // Android Chrome: continuous mode duplicates text, so we use short segments
+  // and restart automatically until the user taps "send".
+  let rec = null, recActive = false, userStopped = false, fatalError = false;
+  let committed = "", segmentFinal = "", interim = "", listenTimer = null;
+  let startWatchdog = null, abortedCount = 0, silenceTimer = null, lastHeard = "";
+  let audioStarted = false, stopFallback = null;
+
+  function createRecognizer() {
+    const r = new SR();
+    r.lang = "th-TH";
+    r.interimResults = true;
+    r.continuous = !isAndroid;
+    r.maxAlternatives = 1;
+
+    // Every handler ignores events from an older recognizer (late "end" events
+    // from the previous sentence must never cut the current one).
+    r.onstart = () => { if (r !== rec) return; recActive = true; micTrace("start"); };
+    r.onaudiostart = () => { if (r !== rec) return; audioStarted = true; micTrace("audio"); };
+    r.onresult = (ev) => {
+      if (r !== rec) return;
+      audioStarted = true;
+      let fin = "", tmp = "";
+      for (let i = 0; i < ev.results.length; i++) {
+        const t = ev.results[i][0].transcript;
+        if (ev.results[i].isFinal) fin += t; else tmp += t;
+      }
+      segmentFinal = fin;
+      interim = tmp;
+      renderLive();
+      armAutoSend();
+    };
+    r.onerror = (ev) => {
+      if (r !== rec) return;
+      micTrace("error:" + ev.error);
+      if (ev.error === "not-allowed" || ev.error === "service-not-allowed") {
+        fatalError = true;
+        setStatus("กรุณาอนุญาตให้เว็บไซต์ใช้ไมโครโฟน แล้วลองอีกครั้ง", true);
+      } else if (ev.error === "network") {
+        fatalError = true;
+        setStatus("ระบบแปลงเสียงต้องใช้อินเทอร์เน็ต กรุณาตรวจสอบสัญญาณ", true);
+      } else if (ev.error === "audio-capture") {
+        fatalError = true;
+        setStatus("ไม่พบไมโครโฟนในอุปกรณ์นี้", true);
+      }
+      else if (ev.error === "aborted" && !userStopped) {
+        abortedCount++;
+        if (abortedCount >= 2) {
+          fatalError = true;
+          setStatus("ไมค์ถูกขัดจังหวะ ลองปิดแอปอื่นที่ใช้ไมค์หรือเสียงอยู่ แล้วแตะใหม่", true);
+        }
+      }
+      // "no-speech": handled in onend (restarts until the staff taps send)
+    };
+    r.onend = () => {
+      if (r !== rec) return;
+      recActive = false;
+      clearTimeout(stopFallback);
+      micTrace("end");
+      // iOS sometimes never marks text as final: keep the interim text too
+      committed = joinText(committed, segmentFinal || interim);
+      segmentFinal = ""; interim = "";
+      renderLive();
+      if (state === "listening" && !userStopped && !fatalError) {
+        if (isIOS) {
+          // iPhone: a restart without a tap is "deaf". Send what we have, or ask for a new tap.
+          if (committed.trim()) { finishListening(); return; }
+          setState("idle", "ไมค์หยุดฟังแล้ว แตะปุ่มแล้วพูดใหม่อีกครั้ง");
+          return;
+        }
+        try { r.start(); return; } catch { /* fall through and finish */ }   // Android/desktop: restart is fine
+      }
+      if (state === "listening") finishListening();
+    };
+    return r;
+  }
+
+  function startListening() {
+    if (!SR) return;
+    stopAudio();
+    releaseAudioForMic();   // fully unload the player so the phone can switch to "record"
+    turnSeq++; // ignore any audio still loading from the previous turn
+    committed = ""; segmentFinal = ""; interim = "";
+    userStopped = false; fatalError = false; abortedCount = 0; lastHeard = "";
+    audioStarted = false; recActive = false;
+    clearTimeout(stopFallback);
+    el.retry.hidden = true;
+
+    // A brand-new recognizer for every tap (iPhone fails when one is reused).
+    const old = rec;
+    rec = createRecognizer();
+    if (old) { try { old.abort(); } catch {} }
+
+    // Mic check: not started, or (iPhone) started but not hearing anything.
+    clearTimeout(startWatchdog);
+    startWatchdog = setTimeout(() => {
+      if (state !== "listening") return;
+      if (!recActive || (isIOS && !audioStarted)) {
+        micTrace("watchdog");
+        userStopped = true;
+        const r = rec; rec = null;
+        try { r.abort(); } catch {}
+        setState("idle", "ไมค์ยังไม่พร้อม แตะปุ่มอีกครั้งแล้วพูดได้เลย", true);
+      }
+    }, 3000);
+    try {
+      rec.start();
+    } catch (err) {
+      try { rec.abort(); } catch {}
+      rec = createRecognizer();
+      try { rec.start(); } catch { setStatus("เปิดไมค์ไม่สำเร็จ ลองแตะอีกครั้ง", true); return; }
+    }
+    vibrate([40, 60, 40]);
+    setState("listening");
+    renderLive();
+    clearTimeout(listenTimer);
+    listenTimer = setTimeout(() => { if (state === "listening") stopListening(); }, MAX_LISTEN_MS);
+  }
+
+  function armAutoSend() {
+    if (!el.autoSend.checked || state !== "listening") return;
+    const heard = joinText(committed, segmentFinal || interim);
+    if (!heard || heard === lastHeard) return;      // only new words restart the countdown
+    lastHeard = heard;
+    clearTimeout(silenceTimer);
+    silenceTimer = setTimeout(() => { if (state === "listening") stopListening(true); }, AUTO_SEND_SILENCE_MS);
+  }
+
+  function stopListening(auto) {
+    userStopped = true;
+    lastAuto = auto === true;
+    tapAt = performance.now();
+    clearTimeout(silenceTimer);
+    clearTimeout(listenTimer);
+    vibrate(40);
+    if (recActive) {
+      try { rec.stop(); } catch { finishListening(); return; }
+      clearTimeout(stopFallback);
+      stopFallback = setTimeout(() => {
+        if (state !== "listening") return;
+        micTrace("stop-fallback");
+        committed = joinText(committed, segmentFinal || interim);
+        segmentFinal = ""; interim = "";
+        const r = rec; rec = null;
+        try { r.abort(); } catch {}
+        finishListening();
+      }, 1500);
+    }
+    else finishListening();
+  }
+
+  function finishListening() {
+    clearTimeout(listenTimer);
+    clearTimeout(silenceTimer);
+    clearTimeout(startWatchdog);
+    clearTimeout(stopFallback);
+    const text = joinText(committed, joinText(segmentFinal, "")).trim();
+    committed = ""; segmentFinal = ""; interim = "";
+    el.live.textContent = "";
+    if (state !== "listening") return;
+    if (!text) {
+      setState("idle", fatalError ? el.status.textContent : "ไม่ได้ยินเสียง แตะปุ่มแล้วพูดใหม่อีกครั้ง", true);
+      return;
+    }
+    sendChat(text);
+  }
+
+  function renderLive() {
+    if (state !== "listening") { el.live.textContent = ""; return; }
+    const done = joinText(committed, segmentFinal);
+    el.live.textContent = "";
+    if (!done && !interim) { el.live.textContent = "พูดได้เลย…"; return; }
+    keepChatAtBottom();
+    const s = document.createElement("strong");
+    s.textContent = done;
+    el.live.append(s, document.createTextNode(interim ? " " + interim : ""));
+    el.live.scrollTop = el.live.scrollHeight;
+  }
+
+  function joinText(a, b) { return [a, b].map((x) => (x || "").trim()).filter(Boolean).join(" "); }
+
+  /* ===================== Chat turn ===================== */
+  // Flow: staff bubble -> "typing" bubble -> text + voice revealed together.
+  async function sendChat(text, isRetry) {
+    const myTurn = ++turnSeq;
+    const t0 = !isRetry && tapAt ? tapAt : performance.now();
+    const m = { turn: turns + 1, mode: voiceMode, auto: !isRetry && lastAuto, stt_ms: isRetry ? null : Math.round(performance.now() - t0) };
+    tapAt = 0;
+    if (!isRetry) addMessage("staff", text);
+    el.retry.hidden = true;
+    setState("thinking");
+    const bubble = addTyping();
+
+    const body = { sessionId, personaId, level: examLevel, message: text, history: lines.slice(-CHAT_HISTORY_LINES).join("\n"), no_voice: Date.now() < ttsCooldownUntil, tts_prefer: examTtsModel };
+    const useCombined = voiceMode === "ai" && COMBINED_REQUEST && !combinedUnsupported;
+    m.path = voiceMode !== "ai" ? "text" : useCombined ? "combined" : "separate";
+    let data, preUrl = null, preErr = null, preModel = null;
+    const tc = performance.now();
+    try {
+      let r = null;
+      if (useCombined) {
+        try {
+          r = await chatVoice(body, TIMEOUT.chat + TIMEOUT.tts, (head) => {
+            if (myTurn !== turnSeq) return;
+            m.head_ms = Math.round(performance.now() - t0);
+            if (head.customer_reply) recordTurn(m, text, head.customer_reply);
+            setStatus("ลูกค้ากำลังตอบ…");
+            scheduleEarlyReveal(bubble, head.customer_reply, myTurn);
+            armVoiceRelease(bubble, head.customer_reply, myTurn, m);
+          });
+        }
+        catch (e) {
+          if (e.status !== 400) throw e;
+          combinedUnsupported = true;            // older Worker: use chat + tts from now on
+          m.path = "separate";
+        }
+      }
+      if (r) { data = r.data; preUrl = r.url; preErr = r.voiceError; preModel = r.ttsModel; }
+      else data = await api("chat", body, TIMEOUT.chat, 1);
+      m.chat_ms = Math.round(performance.now() - tc);
+    } catch (err) {
+      bubble.remove();
+      failedText = text;
+      m.error = err.type || "ERROR"; pushMetric(m);
+      if (err.type === "API_LIMIT") { cooldown(15); return; }
+      el.retry.hidden = false;
+      setState("idle", sendErrorText(err), true);
+      return;
+    }
+    failedText = "";
+    const reply = data.customer_reply || "ขอโทษนะ ช่วยพูดอีกทีได้ไหม";
+    if (myTurn !== turnSeq) { finishLateTurn(bubble, preUrl, m); return; }
+    if (!m.recorded) recordTurn(m, text, reply);
+    await deliverReply(bubble, reply, preUrl, m, myTurn, t0, preErr, preModel);
+  }
+
+  /* ---------- recorder mode turn (iPhone): audio in, transcript + reply out ---------- */
+  async function sendVoice(b64, isRetry) {
+    const myTurn = ++turnSeq;
+    const t0 = !isRetry && tapAt ? tapAt : performance.now();
+    const m = { turn: turns + 1, mode: voiceMode, path: "voice", auto: !isRetry && lastAuto, stt_ms: null };
+    tapAt = 0;
+    el.retry.hidden = true;
+    const staffBubble = addMessage("staff", "กำลังแปลงเสียง…");
+    staffBubble.classList.add("pending");
+    setState("thinking", "กำลังฟังสิ่งที่คุณพูด…");
+    const bubble = addTyping();
+    const tc = performance.now();
+    let r;
+    try {
+      r = await voiceTurn({
+        sessionId, personaId, level: examLevel, audio: b64, mime: "audio/wav",
+        history: lines.slice(-CHAT_HISTORY_LINES).join("\n"),
+        no_voice: Date.now() < ttsCooldownUntil,
+        tts_prefer: examTtsModel,
+      }, TIMEOUT.chat + TIMEOUT.tts + 8000, (head) => {
+        if (myTurn !== turnSeq) return;
+        m.head_ms = Math.round(performance.now() - t0);   // transcript + reply text ready
+        m.llm_ms = head.llm_ms;
+        const said = (head.staff_text || "").trim();
+        if (!said) return;
+        staffBubble.classList.remove("pending");
+        staffBubble.textContent = said;
+        if (head.customer_reply) recordTurn(m, said, head.customer_reply);
+        keepChatAtBottom();
+        setStatus("ลูกค้ากำลังตอบ…");
+        scheduleEarlyReveal(bubble, head.customer_reply, myTurn);
+        armVoiceRelease(bubble, head.customer_reply, myTurn, m);
+      });
+      m.chat_ms = Math.round(performance.now() - tc);
+    } catch (err) {
+      bubble.remove(); staffBubble.remove();
+      failedAudio = b64;
+      m.error = err.type || "ERROR"; pushMetric(m);
+      if (err.status === 400 && /Invalid action/i.test(err.message)) {
+        setState("idle", "กรุณาอัปเดต worker.js บน Cloudflare เพื่อใช้ไมค์บน iPhone", true);
+        return;
+      }
+      if (err.type === "API_LIMIT") { cooldown(15); return; }
+      el.retry.hidden = false;
+      setState("idle", sendErrorText(err), true);
+      return;
+    }
+    if (myTurn !== turnSeq) {
+      if (m.recorded) finishLateTurn(bubble, r.url, m);      // staff moved on after the text: keep it
+      else { bubble.remove(); staffBubble.remove(); }
+      return;
+    }
+    failedAudio = null;
+    const said = (r.data.staff_text || "").trim();
+    if (!said) {
+      bubble.remove(); staffBubble.remove();
+      setState("idle", "ไม่ได้ยินคำพูด แตะปุ่มแล้วพูดใหม่อีกครั้ง (พูดใกล้ไมค์ขึ้นอีกนิด)", true);
+      return;
+    }
+    staffBubble.classList.remove("pending");
+    staffBubble.textContent = said;
+    const reply = r.data.customer_reply || "ขอโทษนะ ช่วยพูดอีกทีได้ไหม";
+    if (!m.recorded) recordTurn(m, said, reply);
+    await deliverReply(bubble, reply, r.url, m, myTurn, t0, r.voiceError, r.ttsModel);
+  }
+
+  // The conversation history is updated as soon as the text arrives (not when the voice
+  // does), so a slow voice never loses a turn.
+  function recordTurn(m, staffText, reply) {
+    if (m.recorded) return;
+    m.recorded = true;
+    lines.push("พนักงาน: " + staffText, "ลูกค้า: " + reply);
+    turns++;
+  }
+
+  // Never make the staff wait long for the customer's voice: after VOICE_WAIT_MS the
+  // text is shown, the mic is free again, and the voice (if it comes) waits behind the
+  // "ฟังเสียง" button instead of interrupting.
+  function armVoiceRelease(bubble, reply, myTurn, m) {
+    if (voiceMode !== "ai" || !reply) return;
+    if (!bubble._textAt) bubble._textAt = performance.now();
+    clearTimeout(bubble._releaseTimer);
+    bubble._releaseTimer = setTimeout(() => {
+      if (myTurn !== turnSeq || !bubble.isConnected || bubble._gotVoice) return;
+      bubble._released = true;
+      m.voice_slow = true;
+      if (bubble.classList.contains("typing")) revealReply(bubble, reply, "loading");
+      // The mic is free again, but the voice still plays when it arrives,
+      // as long as the staff has not started speaking (see deliverReply).
+      setState("idle", "เสียงลูกค้ากำลังตามมา รอฟังสักครู่ หรือแตะไมค์พูดต่อได้เลย");
+    }, VOICE_WAIT_MS);
+  }
+
+  // A turn whose voice arrived after the staff already moved on: keep text, attach voice.
+  function finishLateTurn(bubble, url, m) {
+    clearTimeout(bubble._releaseTimer);
+    if (!bubble.isConnected) return;
+    if (bubble.classList.contains("typing")) { bubble.remove(); return; }
+    if (url) { bubble._audioUrl = url; setReplayIcon(bubble, "idle"); } else markVoiceFailed(bubble);
+    m.voice_late = true;
+    pushMetric(m);
+  }
+
+  // If the voice is not ready shortly after the text, show the text with a loading
+  // icon so the staff can start reading (voice follows automatically).
+  function scheduleEarlyReveal(bubble, reply, myTurn) {
+    if (!reply || voiceMode !== "ai") return;
+    setTimeout(() => {
+      if (myTurn !== turnSeq || !bubble.isConnected || !bubble.classList.contains("typing")) return;
+      revealReply(bubble, reply, "loading");
+      setStatus("กำลังโหลดเสียงลูกค้า…");
+      if (state === "thinking") el.micLabel.textContent = "กำลังโหลดเสียง…";
+    }, EARLY_REVEAL_MS);
+  }
+
+  async function deliverReply(bubble, reply, preUrl, m, myTurn, t0, preErr, preModel) {
+    // Text only / device voice: reveal right away
+    if (voiceMode !== "ai") {
+      revealReply(bubble, reply);
+      if (voiceMode === "device") {
+        setState("speaking");
+        speakDevice(reply, myTurn);
+      } else setState("idle");
+      m.reply_shown_ms = Math.round(performance.now() - t0);
+      pushMetric(m);
+      return;
+    }
+
+    // AI voice: keep the typing bubble until audio is ready (max REVEAL_WAIT_MS)
+    const t1 = performance.now();
+    let ttsPromise;
+    if (preUrl) ttsPromise = Promise.resolve(preUrl);
+    else if (preErr && preErr.type === "COOLDOWN") {
+      m.voice_error = "COOLDOWN";
+      ttsPromise = Promise.resolve(null);
+    } else if (preErr && preErr.type === "API_LIMIT") {
+      // Quota is full right now: asking again immediately only keeps it full longer.
+      ttsCooldownUntil = Date.now() + TTS_COOLDOWN_MS;
+      m.voice_error = "API_LIMIT"; m.voice_error_msg = preErr.msg.slice(0, 120);
+      ttsPromise = Promise.resolve(null);
+    } else if (Date.now() < ttsCooldownUntil) {
+      m.voice_error = "COOLDOWN";
+      ttsPromise = Promise.resolve(null);
+    } else {
+      if (preErr) { m.voice_error_first = preErr.type; }
+      armVoiceRelease(bubble, reply, myTurn, m);
+      ttsPromise = fetchTtsWithRetry(reply, preErr ? preModel : null).catch((e) => {
+        m.voice_error = e.type || "TTS_ERROR"; m.voice_error_msg = String(e.message || "").slice(0, 120);
+        return null;
+      });
+    }
+    let revealed = !bubble.classList.contains("typing");   // may already be shown early
+    const timer = setTimeout(() => {
+      if (myTurn !== turnSeq || revealed) return;
+      revealed = true;
+      revealReply(bubble, reply, "loading");
+      setState("speaking", "กำลังโหลดเสียงลูกค้า…");
+    }, REVEAL_WAIT_MS);
+
+    let url = null;
+    try { url = await ttsPromise; } catch { url = null; }
+    clearTimeout(timer);
+    if (myTurn !== turnSeq) {
+      // The staff moved on (tapped the mic) while the voice was loading:
+      // keep the audio for replay and clear the loading icon.
+      if (bubble.isConnected && revealed) {
+        if (url) bubble._audioUrl = url;
+        setReplayIcon(bubble, url ? "idle" : "failed");
+      }
+      return;
+    }
+    if (!revealed) revealReply(bubble, reply);
+    revealed = true;
+
+    m.tts_ms = preUrl ? 0 : Math.round(performance.now() - t1);
+    m.tts_ok = !!url;
+    clearTimeout(bubble._releaseTimer);
+    bubble._gotVoice = true;
+    if (bubble._released) {
+      // The mic was freed while waiting. Late voice still plays if the staff has not
+      // started speaking yet (state still "idle" for this turn) and it is not stale.
+      const fresh = bubble._textAt && performance.now() - bubble._textAt < LATE_VOICE_MAX_MS;
+      if (url && myTurn === turnSeq && state === "idle" && fresh) {
+        bubble._audioUrl = url;
+        m.trim_lead_ms = trimByUrl.get(url);
+        m.voice_late_played = true;
+        setState("speaking");
+        playUrl(url, bubble, myTurn, (errName) => { m.voice_error = "PLAY:" + errName; showDebug(m); });
+        m.reply_audio_ms = Math.round(performance.now() - t0);
+        pushMetric(m);
+        return;
+      }
+      if (url) { bubble._audioUrl = url; m.trim_lead_ms = trimByUrl.get(url); setReplayIcon(bubble, "idle"); }
+      else markVoiceFailed(bubble);
+      m.voice_late = true;
+      pushMetric(m);
+      return;
+    }
+    if (url) {
+      bubble._audioUrl = url;
+      m.trim_lead_ms = trimByUrl.get(url);
+      const used = preUrl ? preModel : lastTtsModel;
+      // The exam keeps its FIRST voice model. If that model refuses one sentence, the backup
+      // speaks only that sentence; the next one goes back to the main model (no lasting switch).
+      if (used) { m.tts_model = used; if (!examTtsModel) examTtsModel = used; }
+      setState("speaking");
+      playUrl(url, bubble, myTurn, (errName) => {   // phone refused to start playback
+        m.voice_error = "PLAY:" + errName;
+        showDebug(m);
+      });
+      m.reply_audio_ms = Math.round(performance.now() - t0);
+    } else {
+      markVoiceFailed(bubble);
+      const quota = m.voice_error === "API_LIMIT" || m.voice_error === "COOLDOWN";
+      setState("idle", quota
+        ? "เสียงลูกค้าใช้โควตาเต็มชั่วคราว อ่านข้อความไปก่อนได้ แล้วแตะ \"ฟังเสียง\" ภายหลัง"
+        : "โหลดเสียงลูกค้าไม่สำเร็จ แตะ \"ฟังเสียง\" ที่ข้อความลูกค้าเพื่อลองอีกครั้ง", true);
+    }
+    pushMetric(m);
+  }
+
+  // What went wrong, in words the staff (and the admin) can act on.
+  function sendErrorText(err) {
+    if (err && err.type === "GEMINI_ERROR") {
+      if (DEBUG) console.error("[AI error]", err.message);
+      return "ระบบ AI ตอบไม่สำเร็จ (การตั้งค่าโมเดล) ผู้ดูแลตรวจได้ที่ลิงก์ ?diag=1" + (DEBUG ? " | " + String(err.message).slice(0, 160) : "");
+    }
+    if (err && (err.status === 500 || err.type === "CONFIG_ERROR")) return "ระบบหลังบ้านตั้งค่าไม่ครบ ผู้ดูแลตรวจได้ที่ลิงก์ ?diag=1";
+    return "ส่งไม่สำเร็จ ตรวจสอบอินเทอร์เน็ต แล้วแตะ \"ส่งประโยคเดิมอีกครั้ง\" หรือพูดใหม่";
+  }
+
+  function pushMetric(m) {
+    metrics.push(m);
+    showDebug(m);
+  }
+
+  function voiceErrorText(m) {
+    const e = m.voice_error || "";
+    if (e === "API_LIMIT") return /day|daily|perday/i.test(m.voice_error_msg || "") ? "โควตาเสียงรายวันเต็ม" : "โควตาเสียงต่อนาทีเต็ม";
+    if (e === "COOLDOWN") return "พักขอเสียง 20 วิ หลังโควตาเต็ม";
+    if (e.startsWith("PLAY:")) return "เครื่องไม่ยอมเล่นเสียงอัตโนมัติ (" + e.slice(5) + ")";
+    if (e === "NETWORK" || e === "HTTP_ERROR") return "เน็ตหลุดระหว่างโหลดเสียง";
+    if (e) return "Gemini ไม่ส่งเสียงกลับ (" + e + ")";
+    return "";
+  }
+
+  function showDebug(m) {
+    const sec = (x) => (typeof x === "number" ? (x / 1000).toFixed(1) + " วิ" : "-");
+    const voiceErr = voiceErrorText(m);
+    const short = (x) => String(x).replace(/^gemini-/, "").replace(/-preview-tts$|-tts$/, "");
+    const tail = voiceErr ? " | เสียงล้มเหลว: " + voiceErr
+      : (m.trim_lead_ms != null ? " | ตัดเงียบต้นเสียง " + sec(m.trim_lead_ms) : "") + (m.tts_model ? " | เสียงจาก " + short(m.tts_model) : "");
+    const msg = m.head_ms != null
+      ? "[" + m.path + "] ข้อความ " + sec(m.head_ms) + (m.llm_ms != null ? " (AI " + sec(m.llm_ms) + ")" : "") + " | เสียงมาเพิ่ม " + sec(m.reply_audio_ms != null ? m.reply_audio_ms - m.head_ms : null) + " | ได้ยินคำตอบ " + sec(m.reply_audio_ms) + tail
+      : "[" + m.path + "] แชท " + sec(m.chat_ms) + " | เสียง " + sec(m.tts_ms) + " | ได้ยินคำตอบ " + sec(m.reply_audio_ms || m.reply_shown_ms) + tail;
+    console.log("[latency]", m);
+    if (DEBUG) setStatus(msg);
+  }
+
+
+  function micTrace(ev) {
+    micLog.push(Math.round(performance.now()) + ":" + ev);
+    if (micLog.length > 12) micLog.shift();
+    if (DEBUG) setStatus("ไมค์: " + micLog.slice(-4).join(" › "));
+  }
+
+  function revealReply(bubble, reply, mode) {
+    bubble.classList.remove("typing");
+    bubble.textContent = "";
+    const t = document.createElement("span");
+    t.className = "txt";
+    t.textContent = reply;
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "replay";
+    b.setAttribute("aria-label", "ฟังอีกครั้ง");
+    b.addEventListener("click", () => replay(bubble, reply));
+    bubble.append(t, b);
+    bubble._text = reply;
+    setReplayIcon(bubble, mode === "loading" ? "loading" : "idle");
+    updateTurns();
+    if (turns === 1 && window.innerWidth < 900) setPersonaOpen(false);
+    keepChatAtBottom();
+  }
+
+  function setReplayIcon(bubble, mode) {
+    const b = bubble.querySelector(".replay");
+    if (!b) return;
+    b.classList.toggle("retry", mode === "failed");
+    if (mode === "playing") b.innerHTML = '<span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>';
+    else if (mode === "loading") b.innerHTML = '<span class="dots" aria-hidden="true" style="transform:scale(.6)"><i></i><i></i><i></i></span>';
+    else if (mode === "failed") b.innerHTML = SPEAKER_SVG + "<span>ฟังเสียง</span>";
+    else b.innerHTML = SPEAKER_SVG;
+  }
+
+  function markVoiceFailed(bubble) { setReplayIcon(bubble, "failed"); }
+
+  function cooldown(seconds) {
+    let left = seconds;
+    setState("cooldown", "");
+    const tick = () => {
+      if (left <= 0) {
+        el.retry.hidden = !failedText;
+        setState("idle", failedText ? "พร้อมแล้ว แตะ \"ส่งประโยคเดิมอีกครั้ง\" หรือพูดใหม่" : undefined);
+        return;
+      }
+      el.micLabel.textContent = "รอ " + left + " วินาที";
+      setStatus("ระบบมีผู้ใช้งานพร้อมกันมาก กรุณารอสักครู่");
+      left--;
+      setTimeout(tick, 1000);
+    };
+    tick();
+  }
+
+  /* ===================== Audio ===================== */
+  // One <audio> element for the whole session:
+  // - plays through the speaker even when the iPhone silent switch is on
+  // - unlocked once inside a tap, then reusable without a gesture
+  // - AI voice never silently falls back to the device voice (keeps one voice per session)
+  const SPEAKER_SVG = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg>';
+  const player = new Audio();
+  player.preload = "auto";
+  player.setAttribute("playsinline", "");
+  let audioUnlocked = false;
+  let playingBubble = null;
+  let audioUrls = [];
+  let voices = [];
+  const SILENT_URL = URL.createObjectURL(makeWav(new Int16Array(1200), 24000));
+
+  if ("speechSynthesis" in window) {
+    const loadVoices = () => { voices = window.speechSynthesis.getVoices(); };
+    loadVoices();
+    window.speechSynthesis.addEventListener("voiceschanged", loadVoices);
+  }
+
+  function unlockAudio() {
+    if (audioUnlocked) return;
+    audioUnlocked = true;
+    try {
+      player.src = SILENT_URL;
+      const p = player.play();
+      // AbortError = we paused it ourselves; the element is still unlocked
+      if (p && p.then) p.then(() => { if (player.src === SILENT_URL) player.pause(); })
+        .catch((e) => { if (!e || e.name !== "AbortError") audioUnlocked = false; });
+    } catch { audioUnlocked = false; }
+  }
+
+  function makeWav(samples, sampleRate) {
+    const buf = new ArrayBuffer(44 + samples.length * 2);
+    const v = new DataView(buf);
+    const w = (o, str) => { for (let i = 0; i < str.length; i++) v.setUint8(o + i, str.charCodeAt(i)); };
+    w(0, "RIFF"); v.setUint32(4, 36 + samples.length * 2, true); w(8, "WAVE");
+    w(12, "fmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+    v.setUint32(24, sampleRate, true); v.setUint32(28, sampleRate * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true);
+    w(36, "data"); v.setUint32(40, samples.length * 2, true);
+    new Int16Array(buf, 44).set(samples);
+    return new Blob([buf], { type: "audio/wav" });
+  }
+
+  function pcmBase64ToWavUrl(base64, sampleRate) {
+    const bin = atob(base64);
+    const len = bin.length - (bin.length % 2);
+    const bytes = new Uint8Array(len);
+    for (let i = 0; i < len; i++) bytes[i] = bin.charCodeAt(i);
+    const all = new Int16Array(bytes.buffer); // Gemini PCM is little-endian, as are all phones
+    const samples = trimSilence(all, sampleRate);
+    lastTrimMs = Math.round(((all.length - samples.length) / sampleRate) * 1000);
+    lastLeadTrimMs = trimLeadMs;
+    const url = URL.createObjectURL(makeWav(samples, sampleRate));
+    audioUrls.push(url);
+    trimByUrl.set(url, trimLeadMs);
+    return url;
+  }
+  const trimByUrl = new Map();   // silence cut from each clip (shown with ?debug=1)
+
+  // Gemini TTS clips often start (and end) with silence: playback "starts" but the
+  // first word comes ~0.5–1 s later. Cut it so the voice begins the moment it plays.
+  let lastTrimMs = 0, lastLeadTrimMs = 0, trimLeadMs = 0;
+  // Trims silence at both ends AND cuts the noise some voice models add after the last
+  // word (a loud, hiss-like burst "like a radio"). Noise = much louder than the speech
+  // and with a very high zero-crossing rate (hiss), sustained 60 ms, in the 2nd half.
+  // Every clip also fades out over the last 120 ms so it never ends with a click.
+  let lastNoiseCutMs = 0;
+  function trimSilence(s, rate) {
+    const WIN = Math.max(1, Math.round(rate * 0.02));   // 20 ms windows
+    const RUN = 3;                                     // 3 windows in a row (60 ms), so clicks are ignored
+    const RMS_T = 300;                                 // about -40 dB
+    const LEAD_PAD = Math.round(rate * 0.03);          // keep 30 ms before the first word
+    const TAIL_PAD = Math.round(rate * 0.12);          // keep 120 ms after the last word
+    const FADE = Math.round(rate * 0.12);              // 120 ms fade-out
+    const n = Math.floor(s.length / WIN);
+    const rms = new Float32Array(n), zcr = new Float32Array(n), loud = new Uint8Array(n);
+    for (let w = 0; w < n; w++) {
+      let sum = 0, zc = 0;
+      for (let k = w * WIN; k < (w + 1) * WIN; k++) {
+        sum += s[k] * s[k];
+        if (k > w * WIN && (s[k] >= 0) !== (s[k - 1] >= 0)) zc++;
+      }
+      rms[w] = Math.sqrt(sum / WIN); zcr[w] = zc / WIN;
+      loud[w] = rms[w] > RMS_T ? 1 : 0;
+    }
+    let first = -1, last = -1;
+    for (let w = 0, run = 0; w < n; w++) { run = loud[w] ? run + 1 : 0; if (run === RUN) { first = w - RUN + 1; break; } }
+    for (let w = n - 1, run = 0; w >= 0; w--) { run = loud[w] ? run + 1 : 0; if (run === RUN) { last = w + RUN - 1; break; } }
+    lastNoiseCutMs = 0;
+    if (first < 0 || last < first) { trimLeadMs = 0; return s; }   // no clear speech: leave untouched
+
+    // typical speech loudness = median of the loud windows
+    const speech = [];
+    for (let w = first; w <= last; w++) if (loud[w]) speech.push(rms[w]);
+    speech.sort((x, y) => x - y);
+    const med = speech[Math.floor(speech.length / 2)] || RMS_T;
+    // look for a sustained hiss burst in the second half of the speech
+    const from = first + Math.floor((last - first) / 2);
+    let noiseAt = -1;
+    for (let w = from, run = 0; w <= last; w++) {
+      const hiss = rms[w] > med * 2.2 && zcr[w] > 0.28;
+      run = hiss ? run + 1 : 0;
+      if (run === RUN) {
+        const cutW = w - RUN + 1;
+        // end at the last real speech window before the burst
+        let back = cutW - 1;
+        while (back > first && !loud[back]) back--;
+        lastNoiseCutMs = Math.round(((last - cutW + 1) * WIN / rate) * 1000);
+        last = Math.max(first, back);
+        noiseAt = cutW * WIN;                          // never pad into the noise
+        break;
+      }
+    }
+    // Thai sentences end on a vowel or voiced sound (ค่ะ ครับ นะ), never on a hiss.
+    // So anything hiss-like after the last voiced syllable is noise, however quiet.
+    // Voiced speech (vowels, ม น ง ร ล) crosses zero rarely: under ~0.12 per sample at 24 kHz.
+    // "Radio" hiss is duller than a pure hiss but still crosses far more often than that.
+    let lastVoiced = -1;
+    for (let w = last; w >= first; w--) { if (loud[w] && zcr[w] < 0.12) { lastVoiced = w; break; } }
+    if (lastVoiced >= first && lastVoiced < last) {
+      let hissy = 0, total = 0;
+      for (let w = lastVoiced + 1; w <= last; w++) { if (loud[w]) { total++; if (zcr[w] >= 0.12) hissy++; } }
+      if (total >= 3 && hissy / total >= 0.6) {
+        const tailCut = Math.round(((last - lastVoiced) * WIN / rate) * 1000);
+        lastNoiseCutMs = Math.max(lastNoiseCutMs, tailCut);
+        if (noiseAt < 0 || (lastVoiced + 1) * WIN < noiseAt) noiseAt = (lastVoiced + 1) * WIN + Math.round(rate * 0.04);
+        last = lastVoiced;
+      }
+    }
+    const start = Math.max(0, first * WIN - LEAD_PAD);
+    let end = Math.min(s.length, (last + 1) * WIN + TAIL_PAD);
+    if (noiseAt > 0) end = Math.min(end, noiseAt);
+    trimLeadMs = Math.round((start / rate) * 1000);
+    const out = s.slice(start, end);                  // a copy, so the fade does not touch the source
+    const f = Math.min(FADE, out.length);
+    for (let i = 0; i < f; i++) out[out.length - f + i] = Math.round(out[out.length - f + i] * (1 - (i + 1) / f));
+    return out;
+  }
+
+
+
+  async function fetchTts(text, avoid) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), TIMEOUT.tts);
+    try {
+      const res = await fetch(WEBHOOK_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ action: "tts", text, personaId, tts_prefer: examTtsModel, tts_avoid: avoid || null }),
+        signal: ctrl.signal,
+      });
+      let data = null;
+      try { data = await res.json(); } catch {}
+      if (!res.ok || !data || data.error) {
+        const err = new Error((data && data.error) || ("HTTP " + res.status));
+        err.type = (data && data.type) || (res.status === 429 ? "API_LIMIT" : "HTTP_ERROR");
+        err.status = res.status;
+        throw err;
+      }
+      const served = res.headers.get("X-TTS-Model") || null;
+      let url;
+      try { url = audioUrlFromGemini(data); }
+      catch (e) { e.model = served; throw e; }          // 200 but no audio: report which model
+      lastTtsModel = served;
+      return url;
+    } catch (e) {
+      if (e.name === "AbortError") { const err = new Error("timeout"); err.type = "NETWORK"; throw err; }
+      throw e;
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  function audioUrlFromGemini(data) {
+    const parts = (data.candidates && data.candidates[0] && data.candidates[0].content && data.candidates[0].content.parts) || [];
+    const part = parts.find((p) => p.inlineData && p.inlineData.data);
+    if (!part) throw Object.assign(new Error("No audio"), { type: "TTS_ERROR" });
+    const m = /rate=(\d+)/.exec(part.inlineData.mimeType || "");
+    return pcmBase64ToWavUrl(part.inlineData.data, m ? Number(m[1]) : 24000);
+  }
+
+  // One request: line 1 = reply JSON (arrives first), rest = voice (or {"error"}).
+  // onHead(data) fires the moment line 1 arrives, before the voice is ready.
+  async function chatVoice(body, timeoutMs, onHead) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+    try {
+      let res;
+      for (let attempt = 0; ; attempt++) {
+        try {
+          res = await fetch(WEBHOOK_URL, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(Object.assign({ action: "chat_voice" }, body)),   // body.action overrides
+            signal: ctrl.signal,
+          });
+          break;
+        } catch (e) {
+          // connection dropped while the phone slept: one quiet retry
+          if (e.name === "AbortError" || attempt >= 1) throw e;
+          await new Promise((r) => setTimeout(r, 700));
+        }
+      }
+      if (!res.ok) {
+        const raw = await res.text();
+        let d = null; try { d = JSON.parse(raw); } catch {}
+        const err = new Error((d && d.error) || "HTTP " + res.status);
+        err.type = (d && d.type) || (res.status === 429 ? "API_LIMIT" : "HTTP_ERROR");
+        err.status = res.status;
+        throw err;
+      }
+      let data = null, rest = "";
+      if (res.body && res.body.getReader) {
+        const reader = res.body.getReader();
+        const dec = new TextDecoder();
+        let buf = "";
+        for (;;) {
+          const { value, done } = await reader.read();
+          if (done) break;
+          buf += dec.decode(value, { stream: true });
+          if (!data) {
+            const cut = buf.indexOf("\n");
+            if (cut >= 0) {
+              data = JSON.parse(buf.slice(0, cut));
+              buf = buf.slice(cut + 1);
+              if (onHead) { try { onHead(data); } catch {} }
+            }
+          }
+        }
+        buf += dec.decode();
+        if (!data) { data = JSON.parse(buf); buf = ""; if (onHead) { try { onHead(data); } catch {} } }
+        rest = buf;
+      } else {
+        const raw = await res.text();
+        const cut = raw.indexOf("\n");
+        data = JSON.parse(cut < 0 ? raw : raw.slice(0, cut));
+        rest = cut < 0 ? "" : raw.slice(cut + 1);
+        if (onHead) { try { onHead(data); } catch {} }
+      }
+      let url = null;
+      let voiceError = null, ttsModel = null;
+      if (rest.trim()) {
+        try {
+          const t = JSON.parse(rest);
+          if (t.error) voiceError = { type: t.type || "TTS_ERROR", msg: String(t.error) };
+          else if (t.data) { ttsModel = t.tts_model || null; url = audioUrlFromGemini(t.data); }
+          else url = audioUrlFromGemini(t);
+        } catch (e) { voiceError = { type: "TTS_ERROR", msg: "no audio in response" }; }
+      } else if (body.no_voice) {
+        voiceError = { type: "COOLDOWN", msg: "voice paused after quota error" };
+      } else if (data && data.customer_reply) {
+        voiceError = { type: "NETWORK", msg: "voice part did not arrive" };
+      }
+      return { data, url, voiceError, ttsModel };
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+
+  async function fetchTtsWithRetry(text, avoid) {
+    try { return await fetchTts(text, avoid); }
+    catch (err) {
+      if (err.type === "API_LIMIT") { ttsCooldownUntil = Date.now() + TTS_COOLDOWN_MS; throw err; }
+      await new Promise((r) => setTimeout(r, TTS_RETRY_DELAY_MS));
+      return await fetchTts(text, err.model || avoid); // same voice name; skip the model that just failed
+    }
+  }
+
+  function quietRecognizer() {
+    // a recognizer still finishing keeps the phone in "call" audio mode during playback
+    if (rec && recActive) { try { rec.abort(); } catch {} recActive = false; micTrace("abort-before-play"); }
+  }
+
+  function playUrl(url, bubble, myTurn, onRefused) {
+    quietRecognizer();
+    setAudioSession("playback");
+    stopAudio();
+    playingBubble = bubble || null;
+    if (bubble) setReplayIcon(bubble, "playing");
+    const done = () => {
+      if (playingBubble === bubble && bubble) setReplayIcon(bubble, "idle");
+      if (playingBubble === bubble) playingBubble = null;
+      if (state === "speaking" && myTurn === turnSeq) setState("idle");
+    };
+    player.onended = done;
+    player.onerror = done;
+    player.src = url;
+    const p = player.play();
+    if (p && p.catch) p.catch((e) => {
+      const name = (e && e.name) || "Error";
+      if (name === "AbortError") return;            // we stopped it ourselves (e.g. mic tapped)
+      // Phone refused to start sound without a fresh tap: play on the next tap anywhere
+      if (bubble) markVoiceFailed(bubble);
+      pendingPlay = { url, bubble, myTurn };
+      if (onRefused) onRefused(name);
+      if (state === "speaking" && myTurn === turnSeq) setState("idle", "แตะที่หน้าจอ 1 ครั้งเพื่อฟังเสียงลูกค้า");
+    });
+  }
+
+  let pendingPlay = null;
+  document.addEventListener("pointerdown", (ev) => {
+    if (!pendingPlay) return;
+    const pp = pendingPlay; pendingPlay = null;
+    if (ev.target.closest && ev.target.closest("#micBtn, #endBtn, .replay")) return;   // those buttons have their own action
+    if (pp.myTurn !== turnSeq || !pp.bubble.isConnected) return;
+    setState("speaking");
+    playUrl(pp.url, pp.bubble, pp.myTurn);
+  }, true);
+
+  function speakDevice(text, myTurn) {
+    const gender = (persona && persona.gender) || "female";
+    const finish = () => { if (state === "speaking" && myTurn === turnSeq) setState("idle"); };
+    if (!("speechSynthesis" in window)) { finish(); return false; }
+    const synth = window.speechSynthesis;
+    synth.cancel();
+    const u = new SpeechSynthesisUtterance(text.replace(/["'“”‘’]/g, "").trim());
+    u.lang = "th-TH"; u.rate = 1; u.pitch = 1;
+    const th = (voices.length ? voices : synth.getVoices()).filter((v) => /^th/i.test(v.lang));
+    const male = th.find((v) => /male|niwat|ชาย/i.test(v.name) && !/female/i.test(v.name));
+    const female = th.find((v) => /female|kanya|premwadee|achara|หญิง/i.test(v.name));
+    u.voice = (gender === "male" ? male : female) || th[0] || null;
+    if (gender === "male" && !male) setStatus("เครื่องนี้ไม่มีเสียงผู้ชายภาษาไทย แนะนำใช้โหมด \"เสียง AI\"");
+    u.onend = finish; u.onerror = finish;
+    synth.speak(u);
+    return true;
+  }
+
+  function stopAudio() {
+    try { player.pause(); } catch {}
+    player.onended = null; player.onerror = null;
+    if (playingBubble) { setReplayIcon(playingBubble, "idle"); playingBubble = null; }
+    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  }
+
+  /* ===================== Recorder mode (iPhone) ===================== */
+  // Standard microphone API (same one video-call sites use) + Web Audio, encoded
+  // as 16 kHz mono WAV and sent to the Worker, where Gemini transcribes it.
+  let recCtx = null, recStream = null, recSource = null, recProc = null, recSink = null;
+  let recChunks = [], recRate = 48000, recStartAt = 0, recTick = null;
+  let heardVoice = false, lastLoudAt = 0, recLevel = 0, recStarting = false;
+  const VOICE_RMS = 0.02;   // above this = someone is speaking
+
+  // Runs inside the tap (a user gesture), so a fresh audio engine is allowed to start.
+  // After the screen was locked or the app hidden, iPhone leaves the old one "interrupted"
+  // and it never delivers sound again, so we replace it instead of resuming it.
+  let needFreshCtx = false;
+  // iPhone keeps "call" audio mode (hiss, "radio" sound) while it thinks we still record.
+  // Tell Safari explicitly when we record and when we only play (no-op elsewhere).
+  function setAudioSession(type) {
+    try { if (navigator.audioSession) navigator.audioSession.type = type; } catch {}
+  }
+  function primeRecorder() {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return;
+    if (recCtx && (needFreshCtx || recCtx.state === "closed" || recCtx.state === "interrupted")) {
+      micTrace("ctx-renew:" + recCtx.state);
+      try { recCtx.close(); } catch {}
+      recCtx = null;
+    }
+    needFreshCtx = false;
+    setAudioSession("play-and-record");
+    if (!recCtx) recCtx = new AC();
+    if (recCtx.state !== "running") recCtx.resume().catch(() => {});
+  }
+
+  async function startRecording() {
+    if (recStarting) return;
+    recStarting = true;
+    primeRecorder();          // synchronous part of the tap
+    stopAudio();
+    releaseAudioForMic();
+    turnSeq++;
+    el.retry.hidden = true;
+    setStatus("กำลังเปิดไมค์…");
+    try {
+      recStream = await navigator.mediaDevices.getUserMedia({
+        audio: { echoCancellation: false, noiseSuppression: true, autoGainControl: true, channelCount: 1 },
+      });
+    } catch (e) {
+      recStarting = false;
+      micTrace("gum:" + (e && e.name));
+      const denied = e && (e.name === "NotAllowedError" || e.name === "SecurityError");
+      setState("idle", denied
+        ? (isInApp ? "แอปนี้ไม่อนุญาตให้ใช้ไมค์ กรุณาเปิดลิงก์นี้ใน Safari (แตะ ⋮ แล้วเลือกเปิดในเบราว์เซอร์)" : "กรุณาอนุญาตให้เว็บไซต์ใช้ไมโครโฟน แล้วลองอีกครั้ง")
+        : e && e.name === "NotFoundError" ? "ไม่พบไมโครโฟนในอุปกรณ์นี้" : "เปิดไมค์ไม่สำเร็จ แตะปุ่มอีกครั้ง", true);
+      return;
+    }
+    try {
+      if (recCtx.state !== "running") { try { await Promise.race([recCtx.resume(), new Promise((r) => setTimeout(r, 600))]); } catch {} }
+      recRate = recCtx.sampleRate;
+      recSource = recCtx.createMediaStreamSource(recStream);
+      recProc = recCtx.createScriptProcessor(4096, 1, 1);
+      recSink = recCtx.createGain(); recSink.gain.value = 0;   // keeps the processor running, silently
+      recChunks = []; heardVoice = false; lastLoudAt = 0; recLevel = 0;
+      recProc.onaudioprocess = (ev) => {
+        const d = ev.inputBuffer.getChannelData(0);
+        recChunks.push(new Float32Array(d));
+        let sum = 0; for (let i = 0; i < d.length; i++) sum += d[i] * d[i];
+        const rms = Math.sqrt(sum / d.length);
+        recLevel = rms;
+        const now = performance.now();
+        if (rms > VOICE_RMS) { if (!heardVoice) micTrace("voice"); heardVoice = true; lastLoudAt = now; }
+        if (el.autoSend.checked && heardVoice && now - lastLoudAt > AUTO_SEND_SILENCE_MS && state === "listening") stopRecording(true);
+      };
+      recSource.connect(recProc); recProc.connect(recSink); recSink.connect(recCtx.destination);
+    } catch (e) {
+      recStarting = false;
+      micTrace("rec-setup:" + (e && e.name));
+      cancelRecording();
+      setState("idle", "เปิดไมค์ไม่สำเร็จ แตะปุ่มอีกครั้ง", true);
+      return;
+    }
+    recStarting = false;
+    micTrace("rec");
+    recStartAt = performance.now();
+    vibrate([40, 60, 40]);
+    setState("listening", el.autoSend.checked ? "กำลังฟัง… หยุดพูดแล้วระบบจะส่งให้เอง" : "กำลังฟัง… พูดจบแล้วแตะปุ่มอีกครั้ง");
+    renderMeter();
+    const myRec = turnSeq;
+    setTimeout(() => {
+      if (state === "listening" && myRec === turnSeq && recChunks.length === 0) {
+        micTrace("no-audio:" + (recCtx && recCtx.state));
+        cancelRecording();
+        needFreshCtx = true;          // next tap starts a brand-new audio engine
+        setState("idle", "ไมค์ยังไม่พร้อมหลังพักหน้าจอ แตะปุ่มอีกครั้งแล้วพูดได้เลย", true);
+      }
+    }, 1500);
+    clearInterval(recTick);
+    recTick = setInterval(() => {
+      if (state !== "listening") return;
+      renderMeter();
+      if (performance.now() - recStartAt > MAX_RECORD_MS) stopRecording(false);
+    }, 120);
+  }
+
+  function renderMeter() {
+    const secs = Math.floor((performance.now() - recStartAt) / 1000);
+    const lvl = Math.min(1, recLevel / 0.12);
+    el.live.textContent = "";
+    const meter = document.createElement("span");
+    meter.className = "meter";
+    for (let i = 0; i < 7; i++) {
+      const b = document.createElement("i");
+      const shape = [0.45, 0.7, 0.9, 1, 0.9, 0.7, 0.45][i];
+      b.style.height = Math.max(4, Math.round(22 * lvl * shape + 4 * Math.random())) + "px";
+      meter.appendChild(b);
+    }
+    const t = document.createElement("span");
+    t.textContent = (heardVoice ? "ได้ยินเสียงแล้ว " : "พูดได้เลย ") + Math.floor(secs / 60) + ":" + String(secs % 60).padStart(2, "0");
+    el.live.append(meter, t);
+  }
+
+  function teardownRecorder() {
+    clearInterval(recTick);
+    try { recProc && (recProc.onaudioprocess = null); } catch {}
+    try { recSource && recSource.disconnect(); } catch {}
+    try { recProc && recProc.disconnect(); } catch {}
+    try { recSink && recSink.disconnect(); } catch {}
+    try { recStream && recStream.getTracks().forEach((t) => t.stop()); } catch {}   // mic off between sentences
+    recSource = recProc = recSink = recStream = null;
+    // Close the recording engine too: while it stays open, phones keep the "call" audio
+    // mode and the customer's voice plays with hiss. A new one is made on the next tap.
+    try { recCtx && recCtx.close(); } catch {}
+    recCtx = null;
+    setAudioSession("playback");
+  }
+
+  function cancelRecording() { teardownRecorder(); recChunks = []; el.live.textContent = ""; }
+
+  function stopRecording(auto) {
+    if (state !== "listening") return;
+    lastAuto = auto === true;
+    tapAt = performance.now();
+    vibrate(40);
+    const chunks = recChunks; recChunks = [];
+    const rate = recRate, heard = heardVoice;
+    const durMs = performance.now() - recStartAt;
+    teardownRecorder();
+    el.live.textContent = "";
+    micTrace("stop:" + Math.round(durMs) + "ms" + (heard ? "" : ":quiet"));
+    if (!heard || durMs < 500) {
+      setState("idle", "ไม่ได้ยินเสียง แตะปุ่มแล้วพูดใหม่อีกครั้ง (พูดใกล้ไมค์ขึ้นอีกนิด)", true);
+      return;
+    }
+    sendVoice(encodeWav16k(chunks, rate));
+  }
+
+  function encodeWav16k(chunks, rate) {
+    let n = 0; chunks.forEach((c) => { n += c.length; });
+    const input = new Float32Array(n); let off = 0;
+    chunks.forEach((c) => { input.set(c, off); off += c.length; });
+    const outRate = 16000, ratio = rate / outRate;
+    const outLen = Math.floor(input.length / ratio);
+    const pcm = new Int16Array(outLen);
+    for (let i = 0; i < outLen; i++) {
+      // average the source samples that fall into this output sample (simple low-pass)
+      const a = Math.floor(i * ratio), b = Math.min(input.length, Math.floor((i + 1) * ratio));
+      let sum = 0; for (let j = a; j < b; j++) sum += input[j];
+      const v = Math.max(-1, Math.min(1, sum / Math.max(1, b - a)));
+      pcm[i] = v < 0 ? v * 32768 : v * 32767;
+    }
+    const bytes = new Uint8Array(makeWavBuffer(pcm, outRate));
+    let bin = "";
+    for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+    return btoa(bin);
+  }
+
+  function makeWavBuffer(samples, sampleRate) {
+    const buf = new ArrayBuffer(44 + samples.length * 2);
+    const v = new DataView(buf);
+    const w = (o, str) => { for (let i = 0; i < str.length; i++) v.setUint8(o + i, str.charCodeAt(i)); };
+    w(0, "RIFF"); v.setUint32(4, 36 + samples.length * 2, true); w(8, "WAVE");
+    w(12, "fmt "); v.setUint32(16, 16, true); v.setUint16(20, 1, true); v.setUint16(22, 1, true);
+    v.setUint32(24, sampleRate, true); v.setUint32(28, sampleRate * 2, true); v.setUint16(32, 2, true); v.setUint16(34, 16, true);
+    w(36, "data"); v.setUint32(40, samples.length * 2, true);
+    new Int16Array(buf, 44).set(samples);
+    return buf;
+  }
+
+  function voiceTurn(body, timeoutMs, onHead) { return chatVoice(Object.assign({}, body, { action: "voice_turn" }), timeoutMs, onHead); }
+
+  function releaseAudioForMic() {
+    try {
+      player.onended = null; player.onerror = null;
+      player.pause();
+      player.removeAttribute("src");
+      player.load();            // element stays unlocked; it just holds no audio
+    } catch {}
+    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  }
+
+  function releaseAudioUrls() {
+    stopAudio();
+    audioUrls.forEach((u) => URL.revokeObjectURL(u));
+    audioUrls = [];
+  }
+
+  async function replay(bubble, text) {
+    if (state === "listening" || state === "thinking" || state === "busy" || state === "cooldown") return;
+    unlockAudio();
+    const myTurn = ++turnSeq;
+    if (voiceMode === "device") { setState("speaking"); speakDevice(text, myTurn); return; }
+    if (voiceMode === "off") return;
+    if (!bubble._audioUrl) {
+      setReplayIcon(bubble, "loading");
+      setState("speaking", "กำลังโหลดเสียงลูกค้า…");
+      try { bubble._audioUrl = await fetchTtsWithRetry(text); }
+      catch {
+        if (myTurn !== turnSeq) return;
+        markVoiceFailed(bubble);
+        setState("idle", "ยังโหลดเสียงไม่ได้ ลองใหม่อีกครั้งในไม่กี่วินาที", true);
+        return;
+      }
+      if (myTurn !== turnSeq) return;
+    }
+    setState("speaking");
+    playUrl(bubble._audioUrl, bubble, myTurn);
+  }
+
+  /* ===================== Messages ===================== */
+  function addMessage(who, text) {
+    const div = document.createElement("div");
+    div.className = "msg " + who;
+    div.textContent = text;
+    el.chat.appendChild(div);
+    keepChatAtBottom();
+    return div;
+  }
+
+  function addTyping() {
+    const div = document.createElement("div");
+    div.className = "msg ai typing";
+    div.setAttribute("aria-label", "ลูกค้ากำลังพิมพ์");
+    div.innerHTML = '<span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>';
+    el.chat.appendChild(div);
+    keepChatAtBottom();
+    return div;
+  }
+
+  function addSystem(text) {
+    const div = document.createElement("div");
+    div.className = "msg system";
+    div.textContent = text;
+    el.chat.appendChild(div);
+  }
+
+  function keepChatAtBottom() {
+    requestAnimationFrame(() => { el.chat.scrollTop = el.chat.scrollHeight; });
+  }
+
+  /* ===================== Evaluate ===================== */
+  function askEnd() {
+    if (turns < MIN_TURNS) {
+      setStatus("คุยกับลูกค้าอย่างน้อย " + MIN_TURNS + " รอบก่อนส่งประเมิน", true);
+      return;
+    }
+    if (typeof el.dialog.showModal === "function") el.dialog.showModal();
+    else if (window.confirm("จบการสนทนาและส่งประเมินผล?")) evaluate();
+  }
+
+  function closeDialog(ok) {
+    el.dialog.close();
+    if (ok) evaluate();
+  }
+
+  async function evaluate() {
+    stopAudio();
+    turnSeq++;
+    setState("busy");
+    try {
+      const data = await api("evaluate", {
+        sessionId, personaId,
+        staffId: el.staffId.value.trim(),
+        staffName: el.staffName.value.trim(),
+        history: lines.join("\n"),
+        level: examLevel,
+        latency: metrics,
+        device: {
+          version: APP_VERSION,
+          level: examLevel,
+          platform: isIOS ? "ios" : isAndroid ? "android" : "desktop",
+          net: (navigator.connection && navigator.connection.effectiveType) || null,
+          variant: "combined:" + (COMBINED_REQUEST && !combinedUnsupported ? 1 : 0) + ",auto:" + (el.autoSend.checked ? 1 : 0),
+          mic: (USE_RECORDER ? "rec " : "sr ") + micLog.slice(-6).join(" "),
+        },
+      }, TIMEOUT.evaluate, 1);
+      renderResult(data);
+      if (IS_STAGING) faceLab.report(metrics);
+      show("result");
+      el.result.scrollTop = 0;
+    } catch (err) {
+      setState("idle", err.type === "API_LIMIT"
+        ? "ระบบมีผู้ใช้งานพร้อมกันมาก รอ 15 วินาทีแล้วกด \"จบและดูผล\" อีกครั้ง"
+        : "ประเมินผลไม่สำเร็จ ตรวจสอบอินเทอร์เน็ตแล้วกด \"จบและดูผล\" อีกครั้ง", true);
+    }
+  }
+
+  function renderResult(d) {
+    const pct = Number(d.score_percentage) || 0;
+    el.score.textContent = pct + "%";
+    el.verdict.textContent = d.is_pass ? "ผ่านเกณฑ์" : "ยังไม่ผ่านเกณฑ์";
+    el.verdict.className = "verdict " + (d.is_pass ? "pass" : "fail");
+    const passed = d.passed_steps != null ? d.passed_steps : Math.round(pct / 20);
+    const mustFailed = d.must_failed || [];
+    el.scoreSub.textContent = "ผ่าน " + passed + " จาก 5 ข้อ (เกณฑ์ 4 ข้อ" + ((d.steps || []).some((x) => x.must) ? " และผ่านข้อบังคับทุกข้อ" : "") + ") | ลูกค้า: " + ((persona && persona.name) || personaId) + " | " + turns + " รอบ" +
+      (mustFailed.length ? "\nไม่ผ่านข้อบังคับ: " + mustFailed.join(", ") : "");
+    el.scoreSub.style.whiteSpace = "pre-line";
+    let chip = document.getElementById("levelChip");
+    if (!chip) { chip = document.createElement("div"); chip.id = "levelChip"; chip.className = "level-chip"; el.scoreSub.after(chip); }
+    chip.textContent = d.level_label || levelLabel || "";
+    chip.hidden = !chip.textContent;
+
+    el.resultSteps.textContent = "";
+    (d.steps || []).forEach((s) => {
+      const li = document.createElement("li");
+      const mark = document.createElement("div");
+      mark.className = "mark " + (s.passed ? "ok" : "no");
+      mark.textContent = s.passed ? "✓" : "✕";
+      mark.setAttribute("aria-label", s.passed ? "ผ่าน" : "ไม่ผ่าน");
+      const body = document.createElement("div");
+      const n = document.createElement("div"); n.className = "step-name"; n.textContent = s.step + ". " + s.name;
+      if (s.must) { const tag = document.createElement("span"); tag.className = "must-tag"; tag.textContent = "ข้อบังคับ"; n.appendChild(tag); }
+      const r = document.createElement("div"); r.className = "step-reason"; r.textContent = s.reason || "";
+      body.append(n, r);
+      if (!s.passed && s.tip) {
+        const t = document.createElement("div"); t.className = "step-tip"; t.textContent = "ลองพูดว่า: " + s.tip;
+        body.append(t);
+      }
+      li.append(mark, body);
+      el.resultSteps.appendChild(li);
+    });
+
+    el.summary.textContent = d.summary || "ไม่มีสรุปจากกรรมการ";
+    const langList = $("langList"); langList.textContent = "";
+    (d.language_issues || []).forEach((x) => { const li = document.createElement("li"); li.textContent = x; langList.appendChild(li); });
+    $("langWrap").hidden = !(d.language_issues && d.language_issues.length);
+    // Every price the staff quoted, with the correct working step by step
+    const priceList = $("priceList"); priceList.textContent = "";
+    const checks = d.price_checks || [];
+    checks.forEach((c) => {
+      // Worker 4.7+: status ok | wrong | unclear, and `counts` marks the final amount that decides the exam
+      const status = c.status || (c.ok ? "ok" : "wrong");
+      const hasStage = c.counts !== undefined;
+      const row = document.createElement("div"); row.className = "pc-row" + (hasStage && !c.counts ? " info" : "");
+      const head = document.createElement("div"); head.className = "pc-head";
+      const mark = document.createElement("span");
+      mark.className = "pc-mark " + (status === "ok" ? "ok" : status === "unclear" ? "unclear" : "bad");
+      mark.textContent = status === "ok" ? "✓" : status === "unclear" ? "?" : "✕";
+      const said = document.createElement("span"); said.className = "pc-said";
+      said.textContent = "พนักงานบอก " + Number(c.stated).toLocaleString("th-TH") + " บาท" +
+        (status === "ok" ? " ถูกต้อง" : status === "unclear" ? " ตรวจไม่ได้ชัดเจน" : " ไม่ถูกต้อง");
+      head.append(mark, said); row.appendChild(head);
+      if (hasStage) {
+        const tag = document.createElement("div"); tag.className = "pc-stage" + (c.counts ? " final" : "");
+        tag.textContent = c.counts ? "ยอดสุดท้าย ใช้ตัดสินผลสอบ" : "ระหว่างคุย ไม่นับคะแนน";
+        row.appendChild(tag);
+      }
+      if (c.quote) { const q = document.createElement("div"); q.className = "pc-quote"; q.textContent = "“" + c.quote + "”"; row.appendChild(q); }
+      if (c.note && status !== "ok") { const n = document.createElement("div"); n.className = "pc-note"; n.textContent = c.note; row.appendChild(n); }
+      const calc = document.createElement("div"); calc.className = "pc-calc";
+      (c.lines || []).forEach((t, i, arr) => { const l = document.createElement("div"); l.textContent = t; if (i === arr.length - 1) l.className = "pc-total"; calc.appendChild(l); });
+      row.appendChild(calc);
+      priceList.appendChild(row);
+    });
+    // older Worker: plain list of issues
+    if (!checks.length && d.price_issues && d.price_issues.length) {
+      d.price_issues.forEach((x) => { const r = document.createElement("div"); r.className = "pc-row"; r.textContent = x; priceList.appendChild(r); });
+    }
+    $("priceWrap").hidden = !(checks.length || (d.price_issues && d.price_issues.length));
+    el.keywords.textContent = "";
+    (d.keyword_details || []).forEach((k) => {
+      const li = document.createElement("li"); li.textContent = k; el.keywords.appendChild(li);
+    });
+    el.transcript.textContent = lines.join("\n");
+    setupFeedback(d);
+  }
+
+  /* ===================== Feedback on the evaluation ===================== */
+  // Staff (default): 👍 / 👎 once. Area supervisor (?reviewer=1): full review form.
+  // One send per exam round; a failed send keeps the answer and shows a retry button.
+  const REVIEWER = QS.get("reviewer") === "1";
+  let fbSentFor = "";            // sessionId whose feedback is saved
+  let fbPending = null;          // last payload that failed (for retry)
+  let fbSending = false;
+
+  function segValue(seg) {
+    const b = seg.querySelector('button[aria-checked="true"]');
+    return b ? b.dataset.v : null;
+  }
+  function bindSeg(seg) {
+    seg.addEventListener("click", (e) => {
+      const b = e.target.closest("button");
+      if (!b || !seg.contains(b) || fbSending) return;
+      seg.querySelectorAll("button").forEach((x) => x.setAttribute("aria-checked", String(x === b)));
+      seg.classList.remove("need");
+    });
+  }
+  function resetSeg(seg) {
+    seg.querySelectorAll("button").forEach((x) => x.setAttribute("aria-checked", "false"));
+    seg.classList.remove("need");
+  }
+  function setFbStatus(text, isErr) {
+    const s = $("fbStatus");
+    s.textContent = text || "";
+    s.classList.toggle("err", !!isErr);
+  }
+  function setFbBusy(busy) {
+    fbSending = busy;
+    document.querySelectorAll("#fbStaff button, #fbReviewer button, #fbReviewer textarea, #fbReviewer input, #fbRetry")
+      .forEach((x) => { x.disabled = busy; });
+  }
+
+  function setupFeedback(d) {
+    const steps = d.steps || [];
+    const wrap = $("fbWrap");
+    wrap.hidden = !sessionId || steps.length !== 5;
+    if (wrap.hidden) return;
+    fbPending = null;
+    setFbBusy(false);
+    setFbStatus("");
+    $("fbRetry").hidden = true;
+    $("fbTitle").textContent = REVIEWER ? "ความเห็นหัวหน้าเขตต่อผลประเมิน" : "ความเห็นต่อผลประเมิน";
+    const sent = fbSentFor === sessionId;
+    $("fbStaff").hidden = REVIEWER || sent;
+    $("fbReviewer").hidden = !REVIEWER || sent;
+    $("fbDone").hidden = !sent;
+    if (!REVIEWER) return;
+
+    resetSeg($("fbOverall"));
+    resetSeg($("fbStrict"));
+    $("fbComment").value = "";
+    if (!$("fbName").value) $("fbName").value = store.get("reviewerName", "");
+    const box = $("fbSteps");
+    box.textContent = "";
+    steps.forEach((s, i) => {
+      const row = document.createElement("div"); row.className = "fb-step";
+      const name = document.createElement("div"); name.className = "fb-step-name";
+      const mark = document.createElement("span"); mark.className = "mark " + (s.passed ? "ok" : "no");
+      mark.textContent = s.passed ? "✓" : "✕";
+      mark.setAttribute("aria-label", s.passed ? "กรรมการ AI ให้ผ่าน" : "กรรมการ AI ให้ไม่ผ่าน");
+      name.append(mark, document.createTextNode((s.step || i + 1) + ". " + (s.name || "") + (s.passed ? " (ผ่าน)" : " (ไม่ผ่าน)")));
+      const seg = document.createElement("div"); seg.className = "seg"; seg.setAttribute("role", "radiogroup");
+      seg.setAttribute("aria-label", "ข้อ " + (i + 1) + " เห็นด้วยกับผลหรือไม่");
+      [["agree", "เห็นด้วย"], ["disagree", "ไม่เห็นด้วย"]].forEach(([v, t]) => {
+        const b = document.createElement("button"); b.type = "button"; b.setAttribute("role", "radio");
+        b.setAttribute("aria-checked", "false"); b.dataset.v = v; b.textContent = t; seg.appendChild(b);
+      });
+      bindSeg(seg);
+      row.append(name, seg);
+      box.appendChild(row);
+    });
+  }
+
+  async function sendFeedback(payload) {
+    if (fbSending || fbSentFor === payload.session_id) return;
+    setFbBusy(true);
+    $("fbRetry").hidden = true;
+    setFbStatus("กำลังส่งความเห็น…");
+    try {
+      await api("feedback", payload, 10000, 1);
+      fbSentFor = payload.session_id;
+      fbPending = null;
+      if (payload.reviewer_name) store.set("reviewerName", payload.reviewer_name);
+      if (payload.session_id === sessionId) {
+        $("fbStaff").hidden = true;
+        $("fbReviewer").hidden = true;
+        $("fbThanks").textContent = payload.role === "reviewer"
+          ? "บันทึกความเห็นเรียบร้อยแล้ว ขอบคุณที่ช่วยตรวจผลประเมิน"
+          : "ขอบคุณสำหรับความเห็น ระบบบันทึกไว้แล้ว";
+        $("fbDone").hidden = false;
+        setFbStatus("");
+      }
+    } catch (err) {
+      fbPending = payload;
+      setFbStatus(err.status === 400
+        ? "ข้อมูลไม่ครบหรือไม่ถูกต้อง กรุณาตรวจสอบแล้วส่งอีกครั้ง"
+        : "ส่งความเห็นไม่สำเร็จ ตรวจสอบอินเทอร์เน็ตแล้วแตะ \"ลองส่งอีกครั้ง\"", true);
+      $("fbRetry").hidden = err.status === 400;
+    } finally {
+      setFbBusy(false);
+    }
+  }
+
+  document.querySelectorAll("#fbStaff [data-overall]").forEach((b) => b.addEventListener("click", () => {
+    sendFeedback({ session_id: sessionId, role: "staff", overall: b.dataset.overall, level: examLevel || undefined });
+  }));
+  bindSeg($("fbOverall"));
+  bindSeg($("fbStrict"));
+  $("fbReviewer").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const overall = segValue($("fbOverall"));
+    const strict = segValue($("fbStrict"));
+    const stepSegs = Array.from($("fbSteps").querySelectorAll(".seg"));
+    const stepVals = stepSegs.map(segValue);
+    const name = $("fbName").value.trim();
+    const missing = [];
+    if (!overall) { $("fbOverall").classList.add("need"); missing.push("ภาพรวม"); }
+    stepSegs.forEach((s, i) => { if (!stepVals[i]) s.classList.add("need"); });
+    if (stepVals.some((v) => !v)) missing.push("ผลรายเกณฑ์ให้ครบ 5 ข้อ");
+    if (!strict) { $("fbStrict").classList.add("need"); missing.push("ความยืดหยุ่น"); }
+    if (!name) missing.push("ชื่อผู้ประเมิน");
+    if (missing.length) { setFbStatus("กรุณาเลือกหรือกรอก: " + missing.join(", "), true); return; }
+    sendFeedback({
+      session_id: sessionId, role: "reviewer", overall, strictness: Number(strict),
+      step_agreement: stepVals, comment: $("fbComment").value.trim(), reviewer_name: name,
+      level: examLevel || undefined,
+    });
+  });
+  $("fbRetry").addEventListener("click", () => { if (fbPending) sendFeedback(fbPending); });
+
+  /* ===================== Network ===================== */
+  async function api(action, body, timeoutMs, retries = 0) {
+    let lastErr;
+    for (let i = 0; i <= retries; i++) {
+      const ctrl = new AbortController();
+      const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+      try {
+        const res = await fetch(WEBHOOK_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(Object.assign({ action }, body)),
+          signal: ctrl.signal,
+        });
+        clearTimeout(timer);
+        let data = null;
+        try { data = await res.json(); } catch {}
+        if (!res.ok || !data || data.error) {
+          const err = new Error((data && data.error) || ("HTTP " + res.status));
+          err.type = (data && data.type) || (res.status === 429 ? "API_LIMIT" : "HTTP_ERROR");
+          err.status = res.status;
+          throw err;
+        }
+        return data;
+      } catch (err) {
+        clearTimeout(timer);
+        lastErr = err;
+        if (err.type === "API_LIMIT" || err.status === 400 || err.status === 403) break;
+        if (i < retries) {
+          setStatus("สัญญาณไม่เสถียร กำลังลองใหม่…");
+          await new Promise((r) => setTimeout(r, 1200));
+        }
+      }
+    }
+    throw lastErr;
+  }
+
+  /* ===================== Voice mode ===================== */
+  function cycleVoice() {
+    const i = VOICE_MODES.findIndex((m) => m.id === voiceMode);
+    voiceMode = VOICE_MODES[(i + 1) % VOICE_MODES.length].id;
+    store.set("voiceMode", voiceMode);
+    renderVoiceBtn();
+    if (voiceMode === "off") { stopAudio(); if (state === "speaking") setState("idle"); }
+  }
+  function renderVoiceBtn() {
+    const m = VOICE_MODES.find((x) => x.id === voiceMode) || VOICE_MODES[0];
+    voiceMode = m.id;
+    el.voiceBtn.textContent = m.label;
+  }
+
+  /* ===================== Device helpers ===================== */
+  function vibrate(p) { try { if (navigator.vibrate) navigator.vibrate(p); } catch {} }
+
+  async function requestWakeLock() {
+    try { if ("wakeLock" in navigator && !wakeLock) wakeLock = await navigator.wakeLock.request("screen"); } catch {}
+  }
+  function releaseWakeLock() {
+    try { if (wakeLock) wakeLock.release(); } catch {}
+    wakeLock = null;
+  }
+
+  function onVisibility() {
+    if (IS_STAGING) faceLab.visibility(document.visibilityState === "hidden");
+    if (document.visibilityState === "hidden") {
+      if (state === "listening") {
+        if (USE_RECORDER) cancelRecording();
+        else { userStopped = true; try { rec.abort(); } catch {} }
+        setState("idle", "หยุดฟังเพราะสลับหน้าจอ แตะเพื่อพูดใหม่");
+      }
+      stopAudio();
+      if (state === "speaking") setState("idle");
+      wakeLock = null;
+    } else {
+      if (USE_RECORDER) needFreshCtx = true;
+      api("start", {}, TIMEOUT.start).catch(() => {});
+      if (!el.session.hidden) requestWakeLock();
+    }
+  }
+
+  function debug(tChat, tVoice, source) {
+    const msg = "แชท " + (tChat / 1000).toFixed(1) + " วิ" + (tVoice != null ? " | เสียง (" + source + ") " + (tVoice / 1000).toFixed(1) + " วิ" : "");
+    console.log("[latency]", msg);
+    if (DEBUG) setStatus(msg);
+  }
+})();
+</script>
+</body>
+</html>
